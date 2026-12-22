@@ -1,0 +1,1405 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:02.911
+Willkommen zum Modul Bilder und Design.
+
+2
+00:00:02.911 --> 00:00:10.445
+Du lernst, mit KI Motive zu erzeugen, vorhandene Bilder zu bearbeiten und eine Serie zu bauen, die nach dir aussieht.
+
+3
+00:00:10.445 --> 00:00:12.763
+Das Werkzeug ist dabei austauschbar.
+
+4
+00:00:12.763 --> 00:00:19.910
+Was bleibt, ist dein Handwerk: genau beschreiben, kritisch auswählen und wissen, was du veröffentlichen darfst.
+
+5
+00:00:21.133 --> 00:00:23.501
+Das ist der Stand im Dezember 2026.
+
+6
+00:00:23.501 --> 00:00:28.507
+Als Allrounder nimmst du GPT Image in ChatGPT oder Nano Banana von Google.
+
+7
+00:00:28.507 --> 00:00:32.093
+Midjourney ist stark, wenn es künstlerisch sein soll.
+
+8
+00:00:32.093 --> 00:00:36.896
+Für Schrift und Design lohnen sich Ideogram, Recraft und Adobe Firefly.
+
+9
+00:00:36.896 --> 00:00:43.187
+FLUX und Stable Diffusion kannst du auch selbst betreiben, je nach Modell mit eigener Lizenz.
+
+10
+00:00:43.187 --> 00:00:46.502
+Plattformen wie Leonardo bündeln mehrere Modelle.
+
+11
+00:00:46.502 --> 00:00:51.643
+Die Rangfolge wechselt monatlich, teste deshalb mit deinen eigenen Aufgaben.
+
+12
+00:00:52.867 --> 00:00:55.573
+Ein guter Bildauftrag hat drei Teile.
+
+13
+00:00:55.573 --> 00:00:57.547
+Erstens Motiv und Handlung.
+
+14
+00:00:57.547 --> 00:00:59.888
+Zweitens Stil, Licht und Farben.
+
+15
+00:00:59.888 --> 00:01:10.126
+Drittens Format und Zweck: Wird es ein Titelbild im Querformat oder eine Story im Hochformat, und wo soll Platz für die Überschrift bleiben?
+
+16
+00:01:10.126 --> 00:01:13.418
+Ändere beim Nachbessern immer nur eine Sache.
+
+17
+00:01:13.418 --> 00:01:16.197
+Sonst weißt du nicht, was gewirkt hat.
+
+18
+00:01:17.400 --> 00:01:19.350
+Oft ist ein Bild fast richtig.
+
+19
+00:01:19.350 --> 00:01:20.846
+Dann wirf es nicht weg.
+
+20
+00:01:20.846 --> 00:01:27.802
+Ersetze nur den Bereich, der stört, tausche den Hintergrund oder erweitere das Bild für ein anderes Format.
+
+21
+00:01:27.802 --> 00:01:30.338
+Zum Schluss kannst du es hochskalieren.
+
+22
+00:01:30.338 --> 00:01:38.400
+Wichtig bei echten Fotos: Verändere nichts, was beim Betrachter einen falschen Eindruck von Personen oder Produkten erzeugt.
+
+23
+00:01:39.633 --> 00:01:42.358
+Ein einzelnes schönes Bild ist leicht.
+
+24
+00:01:42.358 --> 00:01:45.657
+Eine Serie, die zusammengehört, ist die Kunst.
+
+25
+00:01:45.657 --> 00:01:52.182
+Arbeite mit einem Referenzbild und einem kurzen Stilblatt mit Farben, Licht und Ausschnitt.
+
+26
+00:01:52.182 --> 00:01:54.978
+Lege am Ende alle Bilder nebeneinander.
+
+27
+00:01:54.978 --> 00:01:57.631
+Ausreißer siehst du nur im Vergleich.
+
+28
+00:01:57.631 --> 00:02:01.073
+So entsteht ein Auftritt, den man wiedererkennt.
+
+29
+00:02:02.300 --> 00:02:07.386
+Bild-KI schreibt inzwischen oft brauchbare Wörter, aber eben nicht zuverlässig.
+
+30
+00:02:07.386 --> 00:02:10.927
+Für Überschriften mit wenigen Wörtern kann das reichen.
+
+31
+00:02:10.927 --> 00:02:14.983
+Längere Texte, Preise und Daten setzt du besser selbst darüber.
+
+32
+00:02:14.983 --> 00:02:17.623
+Lies jeden Buchstaben, vor allem Umlaute.
+
+33
+00:02:17.623 --> 00:02:22.130
+Und prüfe auf dem Handy, ob man es auf den ersten Blick erfassen kann.
+
+34
+00:02:23.333 --> 00:02:30.226
+Für Produktbilder nimmst du am besten ein eigenes Foto als Grundlage und lässt die KI Umgebung und Licht gestalten.
+
+35
+00:02:30.226 --> 00:02:33.702
+Das Produkt selbst muss so bleiben, wie es geliefert wird.
+
+36
+00:02:33.702 --> 00:02:40.235
+Zeigt das Bild mehr, als im Paket liegt, bekommst du Rücksendungen und im schlimmsten Fall rechtlichen Ärger.
+
+37
+00:02:40.235 --> 00:02:41.433
+Schön ja, aber wahr.
+
+38
+00:02:42.667 --> 00:02:45.177
+Ein Vorschaubild muss winzig funktionieren.
+
+39
+00:02:45.177 --> 00:02:49.497
+Ein klarer Blickfang, starker Kontrast und höchstens eine Handvoll Wörter.
+
+40
+00:02:49.497 --> 00:02:54.284
+Mach zwei Entwürfe und sieh sie dir in der Größe an, in der sie später erscheinen.
+
+41
+00:02:54.284 --> 00:02:57.553
+Und versprich im Bild nichts, was der Inhalt nicht hält.
+
+42
+00:02:57.553 --> 00:03:00.647
+Das bringt Klicks, aber keine Zuschauer, die bleiben.
+
+43
+00:03:01.867 --> 00:03:04.971
+Ein Karussell ist ein kleiner Vortrag zum Wischen.
+
+44
+00:03:04.971 --> 00:03:08.136
+Die erste Seite entscheidet, ob jemand weitermacht.
+
+45
+00:03:08.136 --> 00:03:10.309
+Danach gilt: ein Gedanke pro Seite.
+
+46
+00:03:10.309 --> 00:03:18.007
+Bau dir einmal eine Vorlage, am besten als HTML oder in deinem Designwerkzeug, und lass die KI nur noch die Inhalte liefern.
+
+47
+00:03:18.007 --> 00:03:21.297
+Das sieht ruhiger aus als jedes Mal ein neues Design.
+
+48
+00:03:22.500 --> 00:03:27.875
+Bevor du hundert Inhalte erzeugst, leg fest, wie du aussehen und klingen willst.
+
+49
+00:03:27.875 --> 00:03:34.326
+Farben mit festen Werten, zwei Schriften, ein paar Vorbildbilder und einige Sätze in deinem Ton.
+
+50
+00:03:34.326 --> 00:03:37.349
+Diese eine Seite gibst du jedem Werkzeug mit.
+
+51
+00:03:37.349 --> 00:03:42.120
+Dann musst du nicht jedes Ergebnis mühsam auf deine Linie zurückbiegen.
+
+52
+00:03:43.333 --> 00:03:45.528
+Drei Regeln ersparen dir viel Ärger.
+
+53
+00:03:45.528 --> 00:03:48.941
+Echte Menschen zeigst du nur, wenn sie zugestimmt haben.
+
+54
+00:03:48.941 --> 00:03:52.294
+Fremde Marken und bekannte Figuren baust du nicht nach.
+
+55
+00:03:52.294 --> 00:04:00.584
+Und rein maschinell erzeugte Bilder sind nach deutschem Urheberrecht in der Regel nicht geschützt, weil die menschliche Schöpfung fehlt.
+
+56
+00:04:00.584 --> 00:04:04.973
+Lies außerdem die Bedingungen deines Werkzeugs zur gewerblichen Nutzung.
+
+57
+00:04:06.200 --> 00:04:13.183
+Seit dem zweiten August 2026 gelten in der EU die Transparenzpflichten aus Artikel 50 der KI-Verordnung.
+
+58
+00:04:13.183 --> 00:04:20.904
+Wer echt wirkende, künstlich erzeugte oder veränderte Bilder, Töne oder Videos veröffentlicht, muss das offenlegen.
+
+59
+00:04:20.904 --> 00:04:23.523
+Dazu kommen die Regeln der Plattformen.
+
+60
+00:04:23.523 --> 00:04:25.739
+Mein Rat: Kennzeichne im Zweifel.
+
+61
+00:04:25.739 --> 00:04:29.700
+Ein kurzer Hinweis kostet wenig, verlorenes Vertrauen viel.
+
+62
+00:04:30.933 --> 00:04:31.508
+Jetzt du.
+
+63
+00:04:31.508 --> 00:04:33.805
+Halte an und schreib dein Stilblatt.
+
+64
+00:04:33.805 --> 00:04:38.782
+Dann erzeuge zu einem Thema ein Titelbild, eine Karussellseite und eine Story.
+
+65
+00:04:38.782 --> 00:04:40.569
+Leg alle drei nebeneinander.
+
+66
+00:04:40.569 --> 00:04:42.101
+Passen Farben und Licht?
+
+67
+00:04:42.101 --> 00:04:43.887
+Stimmen Schrift und Details?
+
+68
+00:04:43.887 --> 00:04:45.546
+Bessere genau einmal nach.
+
+69
+00:04:45.546 --> 00:04:48.673
+So lernst du, was dein Stilblatt noch nicht sagt.
+
+1
+00:04:52.270 --> 00:05:00.582
+Im Modul Video lernst du den ganzen Weg: planen, Szenen erzeugen, animieren, schneiden, vertonen und in die richtigen Formate bringen.
+
+2
+00:05:00.582 --> 00:05:08.211
+Übrigens ist dieser Kurs selbst so entstanden, mit Folien, Sprechertext, KI-Stimme und automatisch gerenderten Animationen.
+
+3
+00:05:08.211 --> 00:05:14.290
+Das Entscheidende ist nicht ein einzelnes Werkzeug, sondern ein Ablauf, den du wiederholen kannst.
+
+4
+00:05:15.503 --> 00:05:21.738
+Bei Google ist inzwischen Gemini Omni der Standard für Video, Veo 3.1 gibt es daneben weiterhin.
+
+5
+00:05:21.738 --> 00:05:24.986
+Außerdem nutzt man zum Beispiel Runway oder Kling.
+
+6
+00:05:24.986 --> 00:05:27.584
+Aber verlass dich nicht auf einen Namen.
+
+7
+00:05:27.584 --> 00:05:32.780
+OpenAI hat Sora im Jahr 2026 eingestellt, und auch Modellversionen verschwinden.
+
+8
+00:05:32.780 --> 00:05:36.677
+Deshalb hältst du Skript, Bilder und Ton als eigene Dateien.
+
+9
+00:05:36.677 --> 00:05:40.833
+Dann kannst du den Generator wechseln, ohne von vorn anzufangen.
+
+10
+00:05:42.037 --> 00:05:44.039
+Das Storyboard spart dir Geld.
+
+11
+00:05:44.039 --> 00:05:47.444
+Schreib zuerst, was der Zuschauer am Ende tun soll.
+
+12
+00:05:47.444 --> 00:05:50.716
+Dann pro Szene ein Bild, ein Satz und eine Dauer.
+
+13
+00:05:50.716 --> 00:05:55.255
+Lass die KI Vorschläge machen, aber entscheide selbst, was wegfällt.
+
+14
+00:05:55.255 --> 00:05:59.194
+Erst wenn das Storyboard stimmt, erzeugst du Videomaterial.
+
+15
+00:05:59.194 --> 00:06:03.267
+Jede Szene, die du vorher streichst, musst du nicht bezahlen.
+
+16
+00:06:04.470 --> 00:06:10.112
+Am besten lässt sich Video steuern, wenn du mit einem geprüften Standbild beginnst.
+
+17
+00:06:10.112 --> 00:06:15.142
+Beschreibe dann genau eine Bewegung, etwa: Die Kamera fährt langsam näher.
+
+18
+00:06:15.142 --> 00:06:19.561
+Je mehr gleichzeitig passieren soll, desto eher entstehen Fehler.
+
+19
+00:06:19.561 --> 00:06:23.299
+Erzeuge kurze Szenen und setze sie im Schnitt zusammen.
+
+20
+00:06:23.299 --> 00:06:26.970
+Das sieht ruhiger aus und lässt sich einzeln ersetzen.
+
+21
+00:06:28.203 --> 00:06:31.332
+Nicht jedes Video braucht einen Videogenerator.
+
+22
+00:06:31.332 --> 00:06:39.188
+Erklärungen, Diagramme und Folien lässt du besser als HTML und CSS bauen und von einem Skript Bild für Bild aufnehmen.
+
+23
+00:06:39.188 --> 00:06:41.651
+Die KI schreibt diesen Code für dich.
+
+24
+00:06:41.651 --> 00:06:49.373
+Der Vorteil: Schrift bleibt gestochen scharf, nichts wird erfunden, und eine Korrektur ist in Minuten neu gerendert.
+
+25
+00:06:50.603 --> 00:06:53.779
+Beim Schnitt nimmt dir die KI die Fleißarbeit ab.
+
+26
+00:06:53.779 --> 00:06:58.511
+Das Video wird zu Text, und was du im Text löschst, verschwindet im Film.
+
+27
+00:06:58.511 --> 00:07:03.697
+Pausen und Füllwörter lassen sich automatisch entfernen, der Ton wird gesäubert.
+
+28
+00:07:03.697 --> 00:07:06.225
+Trotzdem gilt: einmal komplett ansehen.
+
+29
+00:07:06.225 --> 00:07:12.123
+Automatische Schnitte trennen gern mitten im Gedanken oder verschlucken ein wichtiges Wort.
+
+30
+00:07:13.337 --> 00:07:16.915
+Viele sehen Videos ohne Ton, also gehören Untertitel dazu.
+
+31
+00:07:16.915 --> 00:07:22.097
+Die automatische Fassung ist gut, aber Namen, Fachwörter und Zahlen musst du prüfen.
+
+32
+00:07:22.097 --> 00:07:25.984
+Aus einem langen Video kann ein Werkzeug Kurzclips vorschlagen.
+
+33
+00:07:25.984 --> 00:07:29.685
+Nimm nur die, die auch ohne Vorgeschichte verständlich sind.
+
+34
+00:07:29.685 --> 00:07:33.387
+Und beginne mit dem stärksten Satz, nicht mit der Begrüßung.
+
+35
+00:07:34.603 --> 00:07:41.638
+KI-Stimmen klingen heute sehr natürlich und sind praktisch: Ändert sich ein Satz, vertonst du nur diese Stelle neu.
+
+36
+00:07:41.638 --> 00:07:45.186
+Teste vorher, wie Namen und Abkürzungen gesprochen werden.
+
+37
+00:07:45.186 --> 00:07:48.428
+Du kannst auch deine eigene Stimme nachbilden lassen.
+
+38
+00:07:48.428 --> 00:07:50.325
+Dann schütze diesen Zugang gut.
+
+39
+00:07:50.325 --> 00:07:54.423
+Eine fremde Stimme verwendest du nur mit ausdrücklicher Zustimmung.
+
+40
+00:07:55.637 --> 00:07:59.462
+Ein Avatar ist eine sprechende Figur, erzeugt aus deinem Skript.
+
+41
+00:07:59.462 --> 00:08:03.647
+Für Anleitungen und Schulungen in mehreren Sprachen ist das praktisch.
+
+42
+00:08:03.647 --> 00:08:09.445
+Wenn es um deine eigene Geschichte oder um Vertrauen geht, wirkt ein echtes Gesicht meist besser.
+
+43
+00:08:09.445 --> 00:08:11.717
+Und sag offen, dass es ein Avatar ist.
+
+44
+00:08:11.717 --> 00:08:14.407
+Wer sich getäuscht fühlt, kommt nicht wieder.
+
+45
+00:08:15.637 --> 00:08:19.950
+Wenn eine Figur regelmäßig auftreten soll, braucht sie ein Profil.
+
+46
+00:08:19.950 --> 00:08:21.714
+Name, Rolle und Zielgruppe.
+
+47
+00:08:21.714 --> 00:08:24.524
+Feste Referenzbilder und eine feste Stimme.
+
+48
+00:08:24.524 --> 00:08:27.399
+Themen, Tonfall und Dinge, die sie nie sagt.
+
+49
+00:08:27.399 --> 00:08:32.954
+Und in der Beschreibung steht offen, dass es eine KI-Figur ist und wer dahintersteht.
+
+50
+00:08:32.954 --> 00:08:38.247
+Sie behauptet keine eigenen Erlebnisse und gibt keine erfundenen Empfehlungen ab.
+
+51
+00:08:39.470 --> 00:08:42.739
+Stories sind kurz, persönlich und im Hochformat.
+
+52
+00:08:42.739 --> 00:08:48.051
+Halte Text und Gesicht aus den Rändern heraus, dort liegen die Bedienelemente.
+
+53
+00:08:48.051 --> 00:08:52.954
+Drei Bilder reichen oft: eine Frage, eine Antwort, ein nächster Schritt.
+
+54
+00:08:52.954 --> 00:08:58.197
+Nutze Umfragen und Fragen, denn Antworten sind mehr wert als stilles Ansehen.
+
+55
+00:08:58.197 --> 00:09:02.760
+Die KI liefert dir Ideen, die Reaktion auf Antworten übernimmst du.
+
+56
+00:09:03.970 --> 00:09:06.395
+Die Plattformen haben eigene Regeln.
+
+57
+00:09:06.395 --> 00:09:13.604
+YouTube setzt seit 2026 bei fotorealistischen KI-Inhalten auch selbst einen Hinweis, wenn du es nicht tust.
+
+58
+00:09:13.604 --> 00:09:18.657
+TikTok und Meta kennzeichnen ebenfalls, unter anderem anhand von Metadaten.
+
+59
+00:09:18.657 --> 00:09:21.218
+Setz die Angabe beim Hochladen selbst.
+
+60
+00:09:21.218 --> 00:09:23.508
+Ein Hinweis allein ist kein Makel.
+
+61
+00:09:23.508 --> 00:09:26.540
+Problematisch wird es, wenn Inhalte täuschen.
+
+62
+00:09:27.770 --> 00:09:28.392
+Jetzt du.
+
+63
+00:09:28.392 --> 00:09:31.849
+Halte an und baue einen Clip von dreißig Sekunden.
+
+64
+00:09:31.849 --> 00:09:33.577
+Drei Szenen, je ein Satz.
+
+65
+00:09:33.577 --> 00:09:39.729
+Erzeuge die Bilder, gib ihnen eine Bewegung, lass den Text sprechen und setze Untertitel.
+
+66
+00:09:39.729 --> 00:09:44.084
+Dann sieh den Clip am Handy an, einmal ohne Ton und einmal mit.
+
+67
+00:09:44.084 --> 00:09:46.780
+Versteht man beide Male, worum es geht?
+
+1
+00:09:50.400 --> 00:09:54.769
+In diesem Modul baust du dir eine Art Social-Media-Manager mit KI.
+
+2
+00:09:54.769 --> 00:10:00.130
+Er sammelt Themen, schreibt Entwürfe, bereitet Termine vor und wertet Zahlen aus.
+
+3
+00:10:00.130 --> 00:10:02.314
+Die Verantwortung bleibt bei dir.
+
+4
+00:10:02.314 --> 00:10:04.168
+Was rausgeht, gibst du frei.
+
+5
+00:10:04.168 --> 00:10:11.250
+Gerade am Anfang ist das kein Umweg, sondern der Weg, auf dem die KI deinen Ton lernt, weil du korrigierst.
+
+6
+00:10:12.467 --> 00:10:14.741
+Teile die Arbeit in vier Aufgaben.
+
+7
+00:10:14.741 --> 00:10:19.625
+Bei der Strategie liefert die KI Vorschläge, die Entscheidung triffst du.
+
+8
+00:10:19.625 --> 00:10:23.438
+In der Produktion entwirft sie, und du prüfst die Fakten.
+
+9
+00:10:23.438 --> 00:10:27.853
+Veröffentlicht wird über ein Planungswerkzeug mit deiner Freigabe.
+
+10
+00:10:27.853 --> 00:10:33.607
+Bei der Auswertung fasst sie die Zahlen zusammen, und du entscheidest, was du änderst.
+
+11
+00:10:34.833 --> 00:10:38.328
+Ohne feste Themen postet man, was gerade einfällt.
+
+12
+00:10:38.328 --> 00:10:41.334
+Wähle drei bis vier Säulen und bleib dabei.
+
+13
+00:10:41.334 --> 00:10:47.625
+Mische Nützliches, echte Praxisfälle und eine klare Meinung, ein Angebot nur gelegentlich.
+
+14
+00:10:47.625 --> 00:10:51.609
+Die besten Ideen stammen aus echten Fragen deiner Kunden.
+
+15
+00:10:51.609 --> 00:10:55.803
+Sammle sie laufend und lass die KI daraus Vorschläge ordnen.
+
+16
+00:10:57.033 --> 00:11:00.063
+Du musst nicht jeden Tag bei null anfangen.
+
+17
+00:11:00.063 --> 00:11:04.643
+Erstelle eine gute Quelle, etwa ein Video über einen echten Fall.
+
+18
+00:11:04.643 --> 00:11:10.280
+Daraus leitet die KI Beiträge, ein Karussell, Kurzclips und einen Newsletter ab.
+
+19
+00:11:10.280 --> 00:11:12.747
+Passe den Einstieg je Plattform an.
+
+20
+00:11:12.747 --> 00:11:19.863
+Und prüfe jede Ableitung gegen die Quelle, damit keine Behauptung dazukommt, die du nie gemacht hast.
+
+21
+00:11:21.067 --> 00:11:23.406
+Ein Beitrag lebt vom ersten Satz.
+
+22
+00:11:23.406 --> 00:11:28.511
+Beginne mit einem konkreten Fall oder einer Frage, nicht mit dir selbst.
+
+23
+00:11:28.511 --> 00:11:31.348
+Bleib bei einem Gedanken und belege ihn.
+
+24
+00:11:31.348 --> 00:11:32.907
+Zahlen nur mit Quelle.
+
+25
+00:11:32.907 --> 00:11:37.020
+Am Ende eine Frage, auf die man wirklich antworten möchte.
+
+26
+00:11:37.020 --> 00:11:42.267
+Und streiche die typischen KI-Floskeln, denn die erkennt inzwischen jeder.
+
+27
+00:11:43.500 --> 00:11:44.778
+Arbeite in Blöcken.
+
+28
+00:11:44.778 --> 00:11:51.907
+Sammle Ideen laufend, schreib einmal pro Woche alle Entwürfe, lies sie mit Abstand und plane sie dann ein.
+
+29
+00:11:51.907 --> 00:11:54.665
+So läuft der Kanal auch in vollen Wochen.
+
+30
+00:11:54.665 --> 00:11:58.499
+Prüfe am Tag vorher, ob ein geplanter Beitrag noch passt.
+
+31
+00:11:58.499 --> 00:12:05.090
+Nichts wirkt ungeschickter als eine fröhliche Ankündigung an einem Tag mit schlechten Nachrichten.
+
+32
+00:12:06.300 --> 00:12:14.177
+Ein KI-Agent kann den Ablauf fast allein fahren: Themen holen, Entwürfe schreiben, Bilder vorschlagen und alles zur Freigabe vorlegen.
+
+33
+00:12:14.177 --> 00:12:17.704
+Gib ihm ein Regelblatt mit Ton, Tabus und erlaubten Quellen.
+
+34
+00:12:17.704 --> 00:12:21.760
+Lass ihn nicht selbst senden und keine Massennachrichten verschicken.
+
+35
+00:12:21.760 --> 00:12:25.640
+Das verstößt oft gegen Plattformregeln und kann dein Konto kosten.
+
+36
+00:12:26.867 --> 00:12:30.760
+Antworten sind der Teil, bei dem Menschen merken, ob jemand da ist.
+
+37
+00:12:30.760 --> 00:12:34.595
+Die KI kann eingehende Nachrichten sortieren und Entwürfe liefern.
+
+38
+00:12:34.595 --> 00:12:36.222
+Du passt sie an und sendest.
+
+39
+00:12:36.222 --> 00:12:40.755
+Beschwerden, Rechtsfragen und persönliche Notlagen übernimmt immer ein Mensch.
+
+40
+00:12:40.755 --> 00:12:44.997
+Wenn ein Chatbot antwortet, muss erkennbar sein, dass es ein Chatbot ist.
+
+41
+00:12:46.200 --> 00:12:47.799
+Schau nicht nur auf Likes.
+
+42
+00:12:47.799 --> 00:12:55.119
+Reichweite zeigt, ob der Beitrag ausgespielt wurde, Bindung, ob er gehalten hat, Reaktionen, ob er etwas ausgelöst hat.
+
+43
+00:12:55.119 --> 00:12:57.395
+Am Ende zählen Anfragen und Verkäufe.
+
+44
+00:12:57.395 --> 00:13:01.270
+Gib der KI die Zahlen der letzten Wochen und frag nach Mustern.
+
+45
+00:13:01.270 --> 00:13:05.760
+Nimm ihre Erklärung als Vermutung und teste sie mit dem nächsten Beitrag.
+
+46
+00:13:06.967 --> 00:13:14.454
+Ein Blog lohnt sich, wenn er etwas enthält, das nicht überall steht: deine Erfahrung, deine Beispiele, deine Messungen.
+
+47
+00:13:14.454 --> 00:13:18.796
+Massenhaft erzeugte Texte ohne Nutzen stuft die Suchmaschine eher ab.
+
+48
+00:13:18.796 --> 00:13:21.690
+Beantworte die Frage früh und vertiefe danach.
+
+49
+00:13:21.690 --> 00:13:25.088
+Und schlage jeden Fakt nach, bevor du veröffentlichst.
+
+50
+00:13:25.088 --> 00:13:27.857
+KI erfindet Quellen erstaunlich überzeugend.
+
+51
+00:13:29.067 --> 00:13:32.803
+Der Newsletter gehört dir, die Reichweite im Netzwerk nicht.
+
+52
+00:13:32.803 --> 00:13:38.097
+Hole die Einwilligung sauber ein, mit Bestätigungsmail, und mach das Abmelden leicht.
+
+53
+00:13:38.097 --> 00:13:41.398
+Schreib in einem festen Rhythmus, den du durchhältst.
+
+54
+00:13:41.398 --> 00:13:44.201
+Die KI hilft bei Betreffzeilen und Entwürfen.
+
+55
+00:13:44.201 --> 00:13:48.187
+Den persönlichen Absatz am Anfang schreibst du am besten selbst.
+
+56
+00:13:49.400 --> 00:13:57.921
+Beim Podcast unterstützt dich die KI vor und nach der Aufnahme: Gliederung, Fragen, Schnitt, Kapitelmarken, Zusammenfassung und Kurzclips.
+
+57
+00:13:57.921 --> 00:14:02.490
+Du kannst auch Folgen ganz mit KI-Stimmen erzeugen, dann sag das deutlich.
+
+58
+00:14:02.490 --> 00:14:07.800
+Ein gutes Mikrofon und ein ruhiger Raum bleiben trotzdem wichtiger als jedes Werkzeug.
+
+1
+00:14:09.200 --> 00:14:12.383
+Willkommen zum Spezialmodul Copywriting mit KI.
+
+2
+00:14:12.383 --> 00:14:17.734
+In diesem Modul geht es um Kundenbewusstsein, Lead-Typen und den Angebots-Lead.
+
+3
+00:14:17.734 --> 00:14:27.080
+Warum du das brauchst: KI schreibt Texte in Sekunden, aber gute Verkaufstexte entstehen nicht durch Prompten allein, sondern durch Wissen.
+
+4
+00:14:27.080 --> 00:14:32.227
+Wer weiß, was sein Leser schon weiß, bekommt von der KI brauchbare Entwürfe.
+
+5
+00:14:32.227 --> 00:14:44.960
+Wir klären die fünf Bewusstseins-Stufen, die fünf Lead-Typen, Emotion vor Logik und die Formel für den Angebots-Lead, und wir schauen auf die typischen Fehler, die KI im Copywriting macht.
+
+6
+00:14:45.733 --> 00:14:49.990
+Die wichtigste Frage im Marketing ist nicht: Was verkaufe ich?
+
+7
+00:14:49.990 --> 00:14:53.422
+Sondern: Was weiß mein potenzieller Kunde bereits?
+
+8
+00:14:53.422 --> 00:15:00.837
+Diese Frage bestimmt, was du sagst und wie du es sagst, vor jeder Anzeige, vor jedem Funnel, vor jedem Text.
+
+9
+00:15:00.837 --> 00:15:10.036
+Die Teilfragen: Was weiß der Leser über dich, über dein Produkt, über sich selbst, über seine Probleme und über existierende Lösungen?
+
+10
+00:15:10.036 --> 00:15:18.961
+Mit dieser Antwort steuerst du die KI: Du gibst ihr die Bewusstseins-Stufe mit, und die Entwürfe treffen sofort den richtigen Ton.
+
+11
+00:15:18.961 --> 00:15:22.393
+Ohne diese Analyse bleibt jeder KI-Text generisch.
+
+12
+00:15:23.600 --> 00:15:27.632
+Eugene Schwartz beschreibt fünf Stufen des Kundenbewusstseins.
+
+13
+00:15:27.632 --> 00:15:36.022
+Oben stehen Most Aware und Product Aware: Die kennen dich und dein Produkt, hier führt das Angebot, und Beweise bauen Zweifel ab.
+
+14
+00:15:36.022 --> 00:15:41.941
+In der Mitte sitzt Solution Aware: Der Leser weiß, dass es Lösungen gibt, aber nicht deine.
+
+15
+00:15:41.941 --> 00:15:45.258
+Erst Verständnis zeigen, dann die Lösung einführen.
+
+16
+00:15:45.258 --> 00:15:53.062
+Bei Problem Aware greifst du Schmerz und Emotion auf, bei Unaware kommst du nur indirekt über Storytelling an den Leser.
+
+17
+00:15:53.062 --> 00:15:57.290
+Faustregel: Je bewusster der Leser, desto direkter die Ansprache.
+
+18
+00:15:58.533 --> 00:16:03.573
+Der Lead ist der Einstieg deines Verkaufstextes, und er ist der wichtigste Teil.
+
+19
+00:16:03.573 --> 00:16:08.864
+Rund achtzig Prozent des Erfolgs entstehen in den ersten zwanzig Prozent des Textes.
+
+20
+00:16:08.864 --> 00:16:15.416
+Deshalb gilt: Never save the good stuff for later, das Stärkste gehört an den Anfang, nicht unters Dach.
+
+21
+00:16:15.416 --> 00:16:21.715
+Wichtig zur Abgrenzung: Lead meint hier den Texteinstieg, nicht den konvertierten Kontakt im Funnel.
+
+22
+00:16:21.715 --> 00:16:28.203
+Wenn du der KI einen Auftrag gibst, legst du den Lead-Typ fest, bevor sie auch nur eine Zeile schreibt.
+
+23
+00:16:29.467 --> 00:16:30.769
+Emotion vor Logik.
+
+24
+00:16:30.769 --> 00:16:34.749
+Erst emotional berühren, dann intellektuell überzeugen.
+
+25
+00:16:34.749 --> 00:16:44.951
+Der Wunsch entsteht im Gefühl, danach suchen wir Gründe zur Rechtfertigung, etwa beim Grillkauf, der erst wollte und dann Argumente brauchte.
+
+26
+00:16:44.951 --> 00:16:50.305
+Der Verstand ist ein Sklave des Herzens, das limbische System hat Vorrang.
+
+27
+00:16:50.305 --> 00:17:00.435
+Für deine KI-Aufträge heißt das: Fordere zuerst Emotion, Bildsprache und den Schmerz des Lesers, und lasse die Argumente erst danach kommen.
+
+28
+00:17:00.435 --> 00:17:04.777
+Ein rein rationaler KI-Text informiert, verkauft aber nicht.
+
+29
+00:17:06.000 --> 00:17:10.139
+Die fünf Lead-Typen, sortiert von direkt nach indirekt.
+
+30
+00:17:10.139 --> 00:17:15.783
+Erstens der Angebots-Lead: Angebot und Nutzen stehen sofort im ersten Satz.
+
+31
+00:17:15.783 --> 00:17:22.255
+Zweitens der Versprechens-Lead: Das größte Versprechen des Produkts eröffnet den Text.
+
+32
+00:17:22.255 --> 00:17:30.081
+Drittens der Problem-Lösungs-Lead: Er führt ein Problem oder einen Geheimtipp ein und öffnet einen Loop.
+
+33
+00:17:30.081 --> 00:17:38.359
+Viertens das große Geheimnis: Wie Typ drei, aber stärker geteasert, das Geheimnis gibt es erst durch den Kauf.
+
+34
+00:17:38.359 --> 00:17:47.690
+Fünftens der Story-Lead, der indirekteste und kraftvollste: Geschichten müssen schnell erzählt sein und zur Big Idea passen.
+
+35
+00:17:48.933 --> 00:17:50.267
+Direkt oder indirekt?
+
+36
+00:17:50.267 --> 00:17:52.807
+Die Antwort hängt von der Zielgruppe ab.
+
+37
+00:17:52.807 --> 00:17:58.586
+Direkt heißt: kleinere, wärmere Zielgruppe, und du startest fast immer damit, keep it lean.
+
+38
+00:17:58.586 --> 00:18:05.381
+Indirekt heißt: größere, kältere Zielgruppe, und die brauchst du beim Skalieren mit wachsendem Werbebudget.
+
+39
+00:18:05.381 --> 00:18:11.286
+Die Risiken der indirekten Variante: Du benutzt sie, obwohl ein direkter Lead gereicht hätte.
+
+40
+00:18:11.286 --> 00:18:15.160
+Die Brücke zum Produkt wird zu lang und der Leser springt ab.
+
+41
+00:18:15.160 --> 00:18:21.383
+Oder du verlierst dich in interessanten Geschichten ohne Bezug, ein Verstoß gegen die Rule of One.
+
+42
+00:18:22.600 --> 00:18:25.222
+B2B und B2C verhalten sich spiegelbildlich.
+
+43
+00:18:25.222 --> 00:18:35.344
+Im B2B kennst du die Zielgruppe: Business Owner kennen ihren Engpass und suchen aktiv, du musst nur ein besseres Angebot präsentieren, also arbeitet man meist direkt.
+
+44
+00:18:35.344 --> 00:18:41.624
+Im B2C holst du erst emotional ab und überzeugst dann den Verstand, also arbeitet man meist indirekter.
+
+45
+00:18:41.624 --> 00:18:50.161
+Der Skalierungspfad: Starte direkt mit dem niedrig hängenden Obst, und weiche mit wachsendem Werbebudget zwangsläufig Richtung indirekt aus.
+
+46
+00:18:50.161 --> 00:18:53.880
+Der Trost fürs B2B: Es lässt sich auch direkt hoch skalieren.
+
+47
+00:18:55.133 --> 00:18:59.677
+Der Angebots-Lead, die einfachste Leadform, die du je schreiben wirst.
+
+48
+00:18:59.677 --> 00:19:05.779
+Das zentrale Versprechen steht nicht am Ende, sondern direkt am Anfang, meist in der Headline.
+
+49
+00:19:05.779 --> 00:19:10.582
+Direktheit ist messbar: Wie schnell kommt der Text zu den Angebotsdetails?
+
+50
+00:19:10.582 --> 00:19:12.270
+Je früher, desto direkter.
+
+51
+00:19:12.270 --> 00:19:18.956
+Er knallt bei richtig guten Angeboten und empfänglicher Zielgruppe, also Most Aware bis Solution Aware.
+
+52
+00:19:18.956 --> 00:19:32.003
+Die Formel: Erst der emotional stärkste Teil des Angebots, dann der größte Nutzen, dann der Wert dieses Nutzens, und unbedingt ein Reason Why, ein nachvollziehbarer Grund, warum es dieses Angebot gibt.
+
+53
+00:19:33.267 --> 00:19:35.956
+Über allen Lead-Typen steht die Big Idea.
+
+54
+00:19:35.956 --> 00:19:46.055
+Jede Leadart funktioniert am besten auf Basis einer einzigen zentralen Idee, und jeder Lead muss früher oder später zurück zu Produkt, Nutzen und Angebot.
+
+55
+00:19:46.055 --> 00:19:54.187
+Für die Arbeit mit KI heißt das: Lege die Big Idea zuerst fest, wähle dann den Lead-Typ dazu und lasse erst jetzt schreiben.
+
+56
+00:19:54.187 --> 00:19:56.614
+Ein Text, eine Idee, eine Zielgruppe.
+
+57
+00:19:56.614 --> 00:20:03.107
+Wenn die KI während des Textes die Idee wechselt, gehört das Ergebnis verworfen, nicht retuschiert.
+
+58
+00:20:04.333 --> 00:20:07.657
+Drei typische Fehler der KI beim Copywriting.
+
+59
+00:20:07.657 --> 00:20:15.928
+Erstens generische Superlative ohne Beweis: Die KI schreibt revolutionär, einzigartig, bahnbrechend, ohne Beleg.
+
+60
+00:20:15.928 --> 00:20:19.399
+Verlange Beispiele, Zahlen und konkrete Nutzen.
+
+61
+00:20:19.399 --> 00:20:28.335
+Zweitens die falsche Awareness-Stufe: Ohne Angabe schreibt die KI für Solution Aware, egal, wo dein Leser wirklich steht.
+
+62
+00:20:28.335 --> 00:20:35.794
+Drittens die verlorene Big Idea: In längeren Texten schweift die KI ab und sammelt Ideen statt einer.
+
+63
+00:20:35.794 --> 00:20:43.843
+Gegenmittel: Zielgruppe, Stufe und Idee in jedem Auftrag mitliefern und zwei Varianten statt einer anfordern.
+
+64
+00:20:45.067 --> 00:20:45.670
+Jetzt du.
+
+65
+00:20:45.670 --> 00:20:52.502
+Schritt eins: Lege für ein echtes Angebot die Awareness-Stufe deiner Zielgruppe und die Big Idea fest.
+
+66
+00:20:52.502 --> 00:20:59.736
+Schritt zwei: Lass die KI drei Lead-Varianten schreiben, Angebots-Lead, Problem-Lösungs-Lead und Story-Lead.
+
+67
+00:20:59.736 --> 00:21:06.904
+Schritt drei: Prüfe die Emotion, ergänze den Reason Why und wähle die beste Variante aus, statt zu mischen.
+
+68
+00:21:06.904 --> 00:21:08.578
+Zeitbox: sechzig Minuten.
+
+69
+00:21:08.578 --> 00:21:20.167
+Für diese Woche: Führe für jeden deiner Texte die Bewusstseins-Stufe als Kopfzeile ein, teste je zwei Lead-Typen gegeneinander und miss die Direktheit deines Angebots-Leads.
+
+1
+00:21:23.610 --> 00:21:27.008
+Willkommen zum Spezialmodul Creative Writing mit KI.
+
+2
+00:21:27.008 --> 00:21:33.869
+Egal, ob E-Book, Roman, Novelle, Sachbuch, Anleitung, Tutorial oder Bewerbung: KI schreibt mit bei allem.
+
+3
+00:21:33.869 --> 00:21:41.188
+Der Knackpunkt ist nicht der einzelne Satz, den die KI gut hinbekommt, sondern das lange, zusammenhängende Werk.
+
+4
+00:21:41.188 --> 00:21:56.610
+Mein Workflow, den wir in diesem Modul durchziehen: Erst das Outline für das gesamte Werk, dann Kapitel für Kapitel schreiben, nach jedem Kapitel ein Review, und dann hängt das nächste Kapitel unten an dieselbe Datei, als TXT oder Code.
+
+5
+00:21:56.610 --> 00:22:09.810
+Du lernst, wie du Figuren und Welt konsistent hältst, wie Sachbücher und Anleitungen aufgebaut sind, wie aus dem Text ein echtes E-Book wird und welche Fehler die KI beim Schreiben typischerweise macht.
+
+6
+00:22:11.043 --> 00:22:12.664
+Beginne nie ohne Outline.
+
+7
+00:22:12.664 --> 00:22:20.831
+Ein langes Werk ohne Gerüst wird inkonsistent, denn die KI vergisst auf Seite dreißig, was sie auf Seite zwei versprochen hat.
+
+8
+00:22:20.831 --> 00:22:34.767
+Das Outline gehört vor den ersten Textentwurf, und es enthält fünf Dinge: Zielgruppe, Kernversprechen, die Kapitelüberschriften, und zu jedem Kapitel drei bis fünf Stichpunkte, was passiert oder was vermittelt wird.
+
+9
+00:22:34.767 --> 00:22:38.527
+Wichtig ist die Haltung: Das Outline ist dein Prüfmaßstab.
+
+10
+00:22:38.527 --> 00:22:42.740
+Jedes Kapitel wird später daran gemessen, nicht an deinem Gefühl.
+
+11
+00:22:42.740 --> 00:22:51.750
+Wenn ein Kapitel vom Outline abweicht, entscheidest du: entweder das Kapitel anpassen oder das Outline ändern und es bewusst dokumentieren.
+
+12
+00:22:51.750 --> 00:22:57.583
+Mit einem sauberen Outline bekommst du von der KI gleich deutlich bessere Kapitelentwürfe.
+
+13
+00:22:58.810 --> 00:23:00.998
+Unser Workflow hat vier Schritte.
+
+14
+00:23:00.998 --> 00:23:07.893
+Schritt eins, das Outline: Lass die KI das komplette Gerüst schreiben, aber übernimm es nicht ungeprüft.
+
+15
+00:23:07.893 --> 00:23:12.003
+Du stellst Kapitel um, streichst, schärfst die Formulierungen.
+
+16
+00:23:12.003 --> 00:23:18.367
+Schritt zwei, Kapitel schreiben: Pro Auftrag genau ein Kapitel, niemals das ganze Werk am Stück.
+
+17
+00:23:18.367 --> 00:23:24.533
+In den Auftrag kommen der Auszug aus dem Outline und ein Rückblick auf das bisher Geschehene.
+
+18
+00:23:24.533 --> 00:23:34.610
+Schritt drei, das Review: Jedes Kapitel sofort gegenlesen, auf Ton, Logik, Länge und rote Fäden, und die Korrekturen durchsetzen, bevor du weitermachst.
+
+19
+00:23:34.610 --> 00:23:43.560
+Schritt vier, anhängen: Das nächste Kapitel kommt unten an dieselbe Datei, als TXT oder Code-Block, und der Kreislauf beginnt von vorn.
+
+20
+00:23:44.777 --> 00:23:51.082
+Das Review ist dein Qualitätsfilter, und er gehört in den Workflow, nicht ans Ende des Projekts.
+
+21
+00:23:51.082 --> 00:23:59.162
+Du prüfst vier Dinge: Stimmt der Ton, folgen Logik und Handlung, wird das Kapitel dem Outline gerecht, und passt die Länge?
+
+22
+00:23:59.162 --> 00:24:09.868
+Für den nächsten Kapitel-Auftrag gibst du eine Kurzfassung der bisherigen Kapitel mit, nicht den ganzen Text: Der Rückblick hält die KI auf Kurs und spart Kontext.
+
+23
+00:24:09.868 --> 00:24:15.058
+Wichtige Konsequenz: Kapitel, die nicht stimmen, lässt du sofort neu schreiben.
+
+24
+00:24:15.058 --> 00:24:19.656
+Kosmetische Retusche eines kaputten Kapitels verschlimmert fast immer.
+
+25
+00:24:19.656 --> 00:24:26.947
+Und halte die Schritte klein: Lieber anderthalbtausend saubere Wörter anhängen als fünftausend unkontrollierte.
+
+26
+00:24:28.177 --> 00:24:32.542
+Bei Romanen und Novellen entscheidet Konsistenz über Qualität.
+
+27
+00:24:32.542 --> 00:24:36.204
+Deshalb baust du zwei Dateien neben dem Outline auf.
+
+28
+00:24:36.204 --> 00:24:47.541
+Erstens die Figurenbibel: Hauptfiguren mit Zielen, Sprache, Geheimnissen und Beziehungen, einmal festgehalten und in jeden Kapitel-Auftrag als Auszug mitgegeben.
+
+29
+00:24:47.541 --> 00:24:54.230
+Zweitens die Weltregeln: Orte, Zeit, und ob es Magie oder Technik gibt, was gilt und was nicht.
+
+30
+00:24:54.230 --> 00:24:59.089
+Ohne diese Regeln erfindet die KI begeistert widersprüchliche Welten.
+
+31
+00:24:59.089 --> 00:25:09.792
+Für die Spannung gibst du pro Kapitel drei Dinge vor: Was soll passieren, was bleibt offen, und wie endet der Aufhänger, der zum nächsten Kapitel zieht.
+
+32
+00:25:09.792 --> 00:25:15.707
+So bleibt die Geschichte deine: Die KI formuliert, du entscheidest, wo sie hinführt.
+
+33
+00:25:16.910 --> 00:25:21.007
+Sachbücher, Anleitungen und Tutorials haben eigene Baupläne.
+
+34
+00:25:21.007 --> 00:25:28.244
+Das Sachbuch-Kapitel folgt der Formel: Problem, Irrtum, Lösung, Beispiel, konkrete Handlung für den Leser.
+
+35
+00:25:28.244 --> 00:25:38.895
+Anleitungen brauchen nummerierte Schritte, ein Satz pro Schritt, und die KI muss Voraussetzungen und typische Fehlerquellen nennen, sonst stolpern Anfänger.
+
+36
+00:25:38.895 --> 00:25:48.112
+Bei Tutorials gilt: Erst das fertige Ergebnis zeigen, dann die Schritte, denn Lernende brauchen das Ziel vor Augen, bevor sie loslegen.
+
+37
+00:25:48.112 --> 00:25:54.461
+Und überall gilt dieselbe eiserne Regel: Jede Behauptung braucht ein Beispiel oder eine Zahl.
+
+38
+00:25:54.461 --> 00:26:01.903
+Lass die KI in jedem Auftrag Beispiele erzwingen, und streiche im Review jede Aussage, die ohne Beleg bleibt.
+
+39
+00:26:01.903 --> 00:26:06.000
+So klingt dein Sachbuch nach Erfahrung statt nach Füllstoff.
+
+40
+00:26:07.210 --> 00:26:12.635
+Über hundert Seiten ist dein größtes Problem nicht das Schreiben, sondern das Gedächtnis.
+
+41
+00:26:12.635 --> 00:26:20.863
+Die KI hat kein echtes Langzeitgedächtnis für dein Manuskript: Dein Outline, deine Figurenbibel und dein Rückblick sind ihr Gedächtnis.
+
+42
+00:26:20.863 --> 00:26:24.643
+Deshalb gehören sie als feste Blöcke in jeden Kapitel-Auftrag.
+
+43
+00:26:24.643 --> 00:26:31.957
+Zweitens der Stil-Anker: Gib ein Muster-Kapitel oder eine knappe Stilbeschreibung mit, also Satzlänge, Ton, Perspektive.
+
+44
+00:26:31.957 --> 00:26:35.431
+Sonst driftet der Stil nach fünf Kapiteln ins Generische.
+
+45
+00:26:35.431 --> 00:26:40.612
+Drittens die Fäden-Liste: Führe eine Liste aller offenen Fragen und Nebengeschichten.
+
+46
+00:26:40.612 --> 00:26:45.671
+Jedes neue Kapitel muss mindestens einen Faden weiterführen oder bewusst streichen.
+
+47
+00:26:45.671 --> 00:26:51.340
+Diese drei Werkzeuge kosten dich Minuten pro Kapitel und retten die Konsistenz deines Werkes.
+
+48
+00:26:54.743 --> 00:26:59.921
+Bewerbungen und Lebenslauf sind Creative Writing mit strengster Wahrheitspflicht.
+
+49
+00:26:59.921 --> 00:27:03.373
+Grundsatz eins: Die KI formt, du lieferst die Inhalte.
+
+50
+00:27:03.373 --> 00:27:07.656
+Erfundene Stationen fliegen spätestens im Vorstellungsgespräch auf.
+
+51
+00:27:07.656 --> 00:27:10.277
+Grundsatz zwei: Maßschneidern pro Stelle.
+
+52
+00:27:10.277 --> 00:27:18.203
+Lass die Anforderungen der Stellenanzeige extrahieren, betone die passenden Erfolge und übernimm die Fachbegriffe der Firma.
+
+53
+00:27:18.203 --> 00:27:26.449
+Grundsatz drei, Struktur: Profil nach oben, dann Stationen mit Wirkung statt Tätigkeitsliste, das Anschreiben maximal eine Seite.
+
+54
+00:27:26.449 --> 00:27:28.431
+Grundsatz vier: doppelt prüfen.
+
+55
+00:27:28.431 --> 00:27:35.271
+Streiche KI-Floskeln wie leidenschaftlich teamorientiert und schreib konkret: Zahlen, Projekte, Ergebnisse.
+
+56
+00:27:35.271 --> 00:27:38.339
+Ein Lebenslauf, der nach KI klingt, fällt durch.
+
+57
+00:27:38.339 --> 00:27:43.133
+Einer, der nach dir klingt und sauber formuliert ist, zieht Einladungen an.
+
+58
+00:27:44.343 --> 00:27:47.669
+Vom Text zum E-Book ist Handwerk, nicht KI-Aufgabe.
+
+59
+00:27:47.669 --> 00:27:55.299
+Schreib den Inhalt als TXT oder Markdown, dann exportierst du nach EPUB und PDF mit einem Konverter oder Layout-Tool.
+
+60
+00:27:55.299 --> 00:28:00.842
+Vorher fehlen die Rahmen: Titel und Untertitel, Klappentext, Widmung, Über den Autor.
+
+61
+00:28:00.842 --> 00:28:07.755
+Lass dir dafür von der KI Varianten liefern und wähle aus, das macht sie deutlich besser als Einzelstücke.
+
+62
+00:28:07.755 --> 00:28:15.907
+Am Ende kommt eine eigene Lektorat-Pass mit einem engen Auftrag: Prüfe nur Rechtschreibung und Grammatik, schreibe nichts um.
+
+63
+00:28:15.907 --> 00:28:20.537
+Sonst baut die KI beim Feinschliff um, was du mühsam stabilisiert hast.
+
+64
+00:28:20.537 --> 00:28:24.971
+Und zum Schluss der Leser-Test: Ein Fremder liest das erste Kapitel.
+
+65
+00:28:24.971 --> 00:28:27.123
+Versteht er es, bleibt er hängen?
+
+66
+00:28:28.343 --> 00:28:31.520
+Drei Prompt-Strategien tragen langes Schreiben.
+
+67
+00:28:31.520 --> 00:28:41.455
+Erstens der Rollen-Prompt: Du bist Ghostwriter im Stil von — und dann kommt eine konkrete Stilvorgabe, zum Beispiel sachlich, kurz, mit Beispielen.
+
+68
+00:28:41.455 --> 00:28:44.361
+Vage Wünsche wie schreibe gut wirken nicht.
+
+69
+00:28:44.361 --> 00:28:53.147
+Zweitens die Kontext-Kapsel: Feste Blöcke, die in jeden Kapitel-Auftrag kommen, also Outline-Auszug, Figuren-Auszug und Rückblick.
+
+70
+00:28:53.147 --> 00:29:00.649
+Du kopierst sie nicht jedes Mal neu, sondern hältst sie in einer Datei und aktualisierst sie nach jedem Review.
+
+71
+00:29:00.649 --> 00:29:08.353
+Drittens Varianten für Schlüsselszenen: Zwei oder drei Versionen anfordern und die beste auswählen, nicht mischen.
+
+72
+00:29:08.353 --> 00:29:11.530
+Mischungen erben die Schwächen beider Entwürfe.
+
+73
+00:29:11.530 --> 00:29:16.463
+Und die Rule of One gilt auch hier: Ein Kapitel, eine Aussage, ein Leser.
+
+74
+00:29:17.677 --> 00:29:20.908
+Drei typische Fehler der KI beim Creative Writing.
+
+75
+00:29:20.908 --> 00:29:28.083
+Erstens Widersprüche: Die Augenfarbe wechselt, die Zeitlinie bricht, der Nebencharakter heißt plötzlich anders.
+
+76
+00:29:28.083 --> 00:29:32.737
+Gegenmittel sind die Konsistenzliste und der Rückblick in jedem Auftrag.
+
+77
+00:29:32.737 --> 00:29:37.778
+Zweitens die Stil-Drift: Nach fünf Kapiteln klingt alles gleich und generisch.
+
+78
+00:29:37.778 --> 00:29:42.367
+Erneuere den Stil-Anker und gib ein Musterkapitel mit, wenn es driftet.
+
+79
+00:29:42.367 --> 00:29:47.344
+Drittens Floskeln: Ein Kribbeln der Vorfreude, die Zeit schien stillzustehen.
+
+80
+00:29:47.344 --> 00:29:51.223
+Führe deine eigene Floskelliste und verbiete sie im Auftrag.
+
+81
+00:29:51.223 --> 00:30:02.017
+Dazu drei Drillregeln: Kapitellängen setzen, das Review gehört in den Workflow und nicht danach, und bei bösen Ausreißern lieber neu schreiben lassen als retuschieren.
+
+82
+00:30:05.443 --> 00:30:06.007
+Jetzt du.
+
+83
+00:30:06.007 --> 00:30:15.209
+Schritt eins: Wähle ein echtes Projekt, entweder ein Mini-E-Book mit fünf Kapiteln, eine Kurzgeschichte oder die Aktualisierung deines Lebenslaufs.
+
+84
+00:30:15.209 --> 00:30:22.658
+Schritt zwei: Lass die KI das Outline schreiben und überarbeite es selbst, Kapitelreihenfolge, Stichpunkte, Zielgruppe.
+
+85
+00:30:22.658 --> 00:30:31.422
+Dann schreibst du Kapitel eins mit deinen Kontext-Blöcken: Outline-Auszug, bei Romanen die Figurenbibel, bei Sachbüchern die Kapitel-Formel.
+
+86
+00:30:31.422 --> 00:30:38.996
+Schritt drei: Review gegen das Outline, Korrektur-Auftrag an die KI, und dann hängt Kapitel zwei unten an dieselbe Datei.
+
+87
+00:30:38.996 --> 00:30:42.564
+Zeitbox: neunzig Minuten für Outline plus erstes Kapitel.
+
+88
+00:30:42.564 --> 00:30:49.763
+Für diese Woche: Baue deine Kontext-Kapsel einmal komplett und nutze sie für jeden weiteren Text, den du schreibst.

@@ -1,0 +1,1001 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.681
+Willkommen zum Spezialmodul JavaScript und TypeScript.
+
+2
+00:00:03.681 --> 00:00:08.056
+JavaScript ist die Sprache deines Frontends, sie läuft in jedem Browser.
+
+3
+00:00:08.056 --> 00:00:13.768
+TypeScript ist dieselbe Sprache, erweitert um Typen, die Fehler finden, bevor die Seite läuft.
+
+4
+00:00:13.768 --> 00:00:24.280
+In diesem Modul lernst du beide Seiten kennen: JavaScript solide verstehen, TypeScript gezielt einsetzen, und die KI als Schreibhilfe, nicht als Ersatz für dein Verständnis.
+
+5
+00:00:25.500 --> 00:00:27.391
+JavaScript in zehn Minuten.
+
+6
+00:00:27.391 --> 00:00:33.763
+Variablen legst du mit let und const an, const immer dann, wenn sich der Wert nicht ändert.
+
+7
+00:00:33.763 --> 00:00:40.415
+Funktionen schreibst du klassisch mit function oder als Pfeilfunktion, beides ist gleichwertig.
+
+8
+00:00:40.415 --> 00:00:50.639
+Bei Daten arbeitest du mit Arrays und Objekten: map wandelt eine Liste um, filter siebt sie aus, und punktnotation holt ein Feld aus einem Objekt.
+
+9
+00:00:50.639 --> 00:00:53.440
+Mehr brauchst du für den Einstieg nicht.
+
+10
+00:00:54.667 --> 00:00:57.441
+Der Browser ist deine Laufzeitumgebung.
+
+11
+00:00:57.441 --> 00:01:04.838
+Über das DOM greifst du auf Elemente zu: querySelector findet sie, textContent und classList ändern sie.
+
+12
+00:01:04.838 --> 00:01:13.872
+Mit addEventListener reagierst du auf Klicks und Eingaben. fetch holt Daten von einer API und wartet mit await auf die Antwort.
+
+13
+00:01:13.872 --> 00:01:21.697
+Und gewöhne dir F12 an: Konsole und Netzwerk-Tab zeigen dir jeden Fehler sofort, nicht erst im Kundengespräch.
+
+14
+00:01:22.900 --> 00:01:26.527
+Vier Schreibweisen begegnen dir in jedem modernen Code.
+
+15
+00:01:26.527 --> 00:01:32.000
+Pfeilfunktionen sind die Kurzfassung für kleine Funktionen, etwa in map und filter.
+
+16
+00:01:32.000 --> 00:01:39.978
+Template-Strings ersetzen die Plus-Zeichen-Ketten: Backtick, Dollar, geschweifte Klammer, und die Variable steht im Text.
+
+17
+00:01:39.978 --> 00:01:44.264
+Destrukturierung holt mehrere Felder auf einmal aus einem Objekt.
+
+18
+00:01:44.264 --> 00:01:48.946
+Und der Spread-Operator kopiert Listen, ohne das Original zu verändern.
+
+19
+00:01:48.946 --> 00:01:53.100
+Die KI schreibt das automatisch, jetzt liest du es flüssig mit.
+
+20
+00:01:54.333 --> 00:01:59.650
+Der wichtigste Knoten im JavaScript-Kopf: async und await. fetch braucht Zeit.
+
+21
+00:01:59.650 --> 00:02:04.216
+Ohne await bekommst du nur ein Versprechen zurück, nicht die Daten.
+
+22
+00:02:04.216 --> 00:02:10.419
+Mit await wartet genau diese Zeile auf die Antwort, während der Rest der Seite weiterläuft.
+
+23
+00:02:10.419 --> 00:02:20.983
+Und denk an den Fehlerfall: Jede Netzwerkanfrage kann scheitern. try und catch fangen das ab und zeigen eine Meldung, statt dass die Funktion still stirbt.
+
+24
+00:02:22.200 --> 00:02:26.591
+TypeScript ist keine zweite Sprache, sondern JavaScript plus Typen.
+
+25
+00:02:26.591 --> 00:02:34.389
+Du beschreibst, welche Felder ein Objekt hat und welchen Typ sie haben, und der Compiler prüft jede Verwendung dagegen.
+
+26
+00:02:34.389 --> 00:02:41.467
+Ein erfundenes Feld oder eine Zahl, wo ein Text erwartet wird, fällt beim Bauen auf, nicht erst beim Kunden.
+
+27
+00:02:41.467 --> 00:02:45.137
+Als Bonus vervollständigt der Editor alle Felder selbst.
+
+28
+00:02:45.137 --> 00:02:48.610
+Am Ende wird alles zu normalem JavaScript kompiliert.
+
+29
+00:02:49.833 --> 00:02:52.781
+Der wertvollste Einsatz von Typen: API-Antworten.
+
+30
+00:02:52.781 --> 00:02:59.819
+Du definierst ein Interface, das beschreibt, was der Endpunkt liefert, welche Felder, welche Typen, was optional ist.
+
+31
+00:02:59.819 --> 00:03:05.594
+Einmal definiert, prüft der Compiler jede Verwendung, und der Editor vervollständigt die Felder.
+
+32
+00:03:05.594 --> 00:03:12.993
+Wenn du eine neue API noch nicht kennst, typisiere die Antwort erst als unknown und prüfe die Felder, bevor du sie benutzt.
+
+33
+00:03:14.200 --> 00:03:16.169
+TypeScript muss kein Umbau sein.
+
+34
+00:03:16.169 --> 00:03:27.430
+Mit JSDoc schreibst du die Typen als Kommentar: Ein Sternchen-Block über der Variable genügt, und der Editor prüft sie, ganz ohne Build-Schritt und ohne eine einzige neue Dateiendung.
+
+35
+00:03:27.430 --> 00:03:37.830
+Für kleine Projekte ist das der sanfte Einstieg: Erst die heißesten Stellen mit Typen sichern, und erst wenn das Projekt wächst, lohnt der Umstieg auf echtes TypeScript.
+
+36
+00:03:39.033 --> 00:03:48.651
+Ehrlich abgewogen: Für kleine Tools und Skripte unter ein paar hundert Zeilen reicht JavaScript völlig, da kostet TypeScript mehr Zeit, als es Fehler findet.
+
+37
+00:03:48.651 --> 00:03:57.839
+TypeScript lohnt sich, sobald mehrere Leute am Code arbeiten, sobald API-Antworten im Spiel sind, und bei allem, was länger leben soll als eine Woche.
+
+38
+00:03:57.839 --> 00:04:02.923
+Die Faustregel lautet: Je länger der Code leben soll, desto mehr lohnen sich Typen.
+
+39
+00:04:04.133 --> 00:04:07.171
+Drei Werkzeuge gehören in jedes JavaScript-Projekt.
+
+40
+00:04:07.171 --> 00:04:12.830
+Vite startet den Entwicklungsserver mit einem Befehl und lädt die Seite neu, während du tippst.
+
+41
+00:04:12.830 --> 00:04:18.072
+ESLint liest deinen Code und findet echte Fehler und Stolperfallen, bevor sie auffallen.
+
+42
+00:04:18.072 --> 00:04:22.778
+Prettier formatiert alles einheitlich, sodass niemand über Einrückung streitet.
+
+43
+00:04:22.778 --> 00:04:27.483
+Alle drei richtest du einmal ein, und jede künftige KI-Sitzung hält sich daran.
+
+44
+00:04:28.700 --> 00:04:31.906
+Die drei häufigsten KI-Fehler im JavaScript-Land.
+
+45
+00:04:31.906 --> 00:04:35.439
+Erstens: Zugriff auf Felder, die es gerade nicht gibt.
+
+46
+00:04:35.439 --> 00:04:40.477
+Optional-Chaining mit dem Fragezeichen rettet dich, wenn ein Objekt leer ist.
+
+47
+00:04:40.477 --> 00:04:42.309
+Zweitens: vergessene awaits.
+
+48
+00:04:42.309 --> 00:04:48.524
+Der Code läuft weiter, aber die Daten sind noch nicht da, und du suchst an der falschen Stelle.
+
+49
+00:04:48.524 --> 00:04:51.795
+Drittens: toter Code aus mehreren Korrekturrunden.
+
+50
+00:04:51.795 --> 00:04:55.590
+Nach jedem KI-Einzug Duplikate löschen und den Diff lesen.
+
+51
+00:04:56.800 --> 00:04:59.657
+Jetzt du: Baue ein kleines Feature zweimal.
+
+52
+00:04:59.657 --> 00:05:03.844
+Ein Formular einlesen, eine Liste filtern, das Ergebnis zeigen.
+
+53
+00:05:03.844 --> 00:05:09.292
+Erst in reinem JavaScript, dann in TypeScript mit einem Interface für deine Daten.
+
+54
+00:05:09.292 --> 00:05:11.352
+Nimm dir je 45 Minuten Zeitbox.
+
+55
+00:05:11.352 --> 00:05:17.200
+Danach vergleichst du ehrlich: Wo hat der Compiler dich aufgehalten, wo hat er geholfen?
+
+56
+00:05:17.200 --> 00:05:20.190
+Diese Erfahrung ist mehr wert als jede Folie.
+
+57
+00:05:23.600 --> 00:05:26.795
+Vier Fehler kosten in diesem Modul am meisten.
+
+58
+00:05:26.795 --> 00:05:30.824
+Variablen ohne const, die sich irgendwo unerwartet ändern.
+
+59
+00:05:30.824 --> 00:05:36.034
+Netzwerkaufrufe ohne catch, deren Fehler verschwinden, bevor du sie siehst.
+
+60
+00:05:36.034 --> 00:05:41.938
+Typen auf später verschoben, denn nachträglich einzufügen ist doppelt so viel Arbeit.
+
+61
+00:05:41.938 --> 00:05:49.370
+Und kein Git: Bevor ein Feature wächst, einen Stand festhalten, damit du immer einen Schritt zurück kannst.
+
+62
+00:05:50.600 --> 00:05:52.696
+Drei Schritte für diese Woche.
+
+63
+00:05:52.696 --> 00:05:59.193
+Erste: Nimm ein bestehendes JavaScript-Skript und rüste es mit Vite, ESLint und Prettier auf.
+
+64
+00:05:59.193 --> 00:06:07.227
+Zweite: Schreibe ein Interface für eine API-Antwort, die du regelmäßig nutzt, und lass den Compiler darüber laufen.
+
+65
+00:06:07.227 --> 00:06:12.746
+Dritte: Initialisiere Git und checke den ersten Stand ein, bevor es weitergeht.
+
+66
+00:06:12.746 --> 00:06:15.890
+Nächstes Spezialmodul: Python für Vibe Coder.
+
+1
+00:06:17.470 --> 00:06:20.629
+Willkommen zum Spezialmodul Python für Vibe Coder.
+
+2
+00:06:20.629 --> 00:06:28.841
+Python ist die Sprache mit der größten Code-Masse im Training der großen Modelle, deshalb schreiben LLMs es besonders zuverlässig.
+
+3
+00:06:28.841 --> 00:06:36.927
+In diesem Modul lernst du die Grundlagen in Minuten, die Werkzeuge für saubere Projekte, und wie du typische KI-Fehler erkennst.
+
+4
+00:06:36.927 --> 00:06:41.160
+Am Ende läuft dein erstes echtes Skript, bereit für den Büroalltag.
+
+5
+00:06:42.370 --> 00:06:43.896
+Python in zehn Minuten.
+
+6
+00:06:43.896 --> 00:06:49.600
+Variablen legst du direkt an, ohne Schlüsselwort, der Inhalt entscheidet über den Typ.
+
+7
+00:06:49.600 --> 00:06:58.887
+Die zwei Arbeitspferde sind Listen in eckigen Klammern und Dictionaries mit Schlüssel-Wert-Paaren, damit modellierst du fast jeden Bürofall.
+
+8
+00:06:58.887 --> 00:07:04.525
+Funktionen beginnst du mit def, und statt geschweifter Klammern zählt die Einrückung.
+
+9
+00:07:04.525 --> 00:07:08.240
+Wer sauber einrückt, schreibt automatisch sauberen Code.
+
+10
+00:07:09.470 --> 00:07:12.156
+Zwei Befehle trennen dich vom Chaos.
+
+11
+00:07:12.156 --> 00:07:24.767
+Mit python -m venv .venv legst du eine isolierte Umgebung an, jedes Projekt bekommt seine eigene. pip installiert Pakete nur in diese Umgebung, das System bleibt sauber.
+
+12
+00:07:24.767 --> 00:07:33.423
+Mit pip freeze schreibst du alle exakten Versionen in die requirements.txt, jeder kann dein Projekt damit nachbauen.
+
+13
+00:07:33.423 --> 00:07:38.050
+Und gewöhne dir an, die Umgebung vor der Arbeit zu aktivieren.
+
+14
+00:07:39.270 --> 00:07:43.432
+Eines der wichtigsten Muster überhaupt: die .env-Datei.
+
+15
+00:07:43.432 --> 00:07:53.193
+Alle Geheimnisse, API-Schlüssel und Passwörter, gehören in eine Datei namens .env, und diese Datei steht sofort in der gitignore.
+
+16
+00:07:53.193 --> 00:07:56.825
+Der Code liest sie über das Paket python-dotenv.
+
+17
+00:07:56.825 --> 00:08:04.316
+So kann der Schlüssel nie in den Code, nie in den Screenshot und nie in das Git-Repository geraten.
+
+18
+00:08:04.316 --> 00:08:09.310
+Die KI kennt dieses Muster, sie schreibt es auf Wunsch direkt mit.
+
+19
+00:08:10.537 --> 00:08:13.854
+Der Alltag im Büro: Daten von einer API holen.
+
+20
+00:08:13.854 --> 00:08:28.779
+Mit dem Paket requests geht das in fünf Zeilen. requests.get ruft die Adresse auf, der Statuscode sagt, ob es geklappt hat, und response.json macht aus der Antwort ein Dictionary, in dem du direkt arbeitest.
+
+21
+00:08:28.779 --> 00:08:33.827
+Der wichtigste Parameter, den Anfänger vergessen: timeout gleich zehn.
+
+22
+00:08:33.827 --> 00:08:37.937
+Ohne ihn wartet dein Skript bei einer hängenden API ewig.
+
+23
+00:08:39.137 --> 00:08:53.287
+Für den Büroalltag ist Python mit pandas ein Kraftpaket. pd.read_excel lädt deine Tabelle als Objekt, filtern ist ein einziger Ausdruck, und to_excel schreibt das Ergebnis als neue Datei.
+
+24
+00:08:53.287 --> 00:09:00.551
+Wenn es feiner werden soll, einzelne Zellen, Formate, mehrere Blätter, kommt openpyxl ins Spiel.
+
+25
+00:09:00.551 --> 00:09:07.967
+Die KI kennt beide Bibliotheken in- und auswendig, beschreibe einfach, was rein und was raus soll.
+
+26
+00:09:09.170 --> 00:09:13.383
+Python-Fehler sind eine Gute-Nachricht: Der Traceback sagt dir alles.
+
+27
+00:09:13.383 --> 00:09:15.154
+Lies ihn von unten nach oben.
+
+28
+00:09:15.154 --> 00:09:19.245
+Die letzte Zeile nennt Fehlertyp und Meldung, das ist die Diagnose.
+
+29
+00:09:19.245 --> 00:09:25.107
+Die Zeilen darüber zeigen den Weg durch deine Dateien, die unterste eigene Zeile ist der Tatort.
+
+30
+00:09:25.107 --> 00:09:32.740
+Wenn du nicht weiterkommst: Traceback und Code zusammen in den Chat, die KI findet die Stelle fast immer im ersten Durchgang.
+
+31
+00:09:33.970 --> 00:09:37.794
+Ein Blick auf pytest, dem Standard-Testwerkzeug für Python.
+
+32
+00:09:37.794 --> 00:09:50.949
+Ein Test hat drei Teile: Daten aufbauen, die Funktion aufrufen, mit assert das Ergebnis gegen die Erwartung prüfen. pytest im Projektordner startet alle Tests auf einmal und listet jede Datei mit Status.
+
+33
+00:09:50.949 --> 00:09:59.050
+Der Clou bei der Arbeit mit KI: Du lässt den Test zuerst schreiben, liest nur die Erwartung, und erst dann entsteht der Code.
+
+34
+00:09:59.050 --> 00:10:04.170
+Wenn der Test grün ist, weißt du, dass die Funktion genau das versprochene tut.
+
+35
+00:10:05.403 --> 00:10:13.847
+Ein Skript wird zum Werkzeug, wenn es drei Dinge bekommt. argparse macht daraus ein Tool mit Parametern, statt Positionen zu raten.
+
+36
+00:10:13.847 --> 00:10:18.359
+Eine main-Funktion mit kleinen Helfern darunter macht den Code lesbar.
+
+37
+00:10:18.359 --> 00:10:27.898
+Und logging ersetzt irgendwann print: mit Zeitstempel und optional in eine Datei, damit du nachvollziehen kannst, was das Tool im Betrieb getan hat.
+
+38
+00:10:27.898 --> 00:10:32.023
+Die ehrliche Grenze: Ab etwa zweihundert Zeilen lohnt der Umbau.
+
+39
+00:10:33.237 --> 00:10:36.782
+Ein Ausblick, denn Python ist auch eine Backend-Sprache.
+
+40
+00:10:36.782 --> 00:10:50.142
+FastAPI baut in sieben Zeilen einen echten Server-Endpunkt, prüft eingehende Daten über Typen mit Pydantic und liefert unter slash docs eine fertige Schnittstellen-Doku im Browser, zum Testen ganz ohne Frontend.
+
+41
+00:10:50.142 --> 00:10:57.107
+Wenn du später eigene APIs betreiben willst, ist das die Brücke zu Modul 50, wo wir Server bauen und deployen.
+
+42
+00:10:58.337 --> 00:11:00.962
+Die drei häufigsten KI-Fehler in Python.
+
+43
+00:11:00.962 --> 00:11:08.840
+Erstens erfundene Pakete: pip meckert sofort, wenn es ein Paket nicht gibt, dann im Chat nachfragen statt es zu erraten.
+
+44
+00:11:08.840 --> 00:11:17.570
+Zweitens alte Syntax: Die KI mischt gern Schreibweisen aus verschiedenen Python-Versionen, die Ausgabe also mit der Doku vergleichen.
+
+45
+00:11:17.570 --> 00:11:26.367
+Drittens Pfad-Chaos: Absolute Pfade mit Backslashes funktionieren nur auf deinem Rechner. pathlib mit relativen Pfaden ist die Lösung.
+
+46
+00:11:27.570 --> 00:11:28.188
+Jetzt du.
+
+47
+00:11:28.188 --> 00:11:34.847
+Wähle ein Problem aus deinem Alltag: Dateien umbenennen, eine Excel auswerten, eine API abfragen.
+
+48
+00:11:34.847 --> 00:11:36.770
+Baue erst das nackte Skript.
+
+49
+00:11:36.770 --> 00:11:41.919
+Dann rüste auf: virtuelle Umgebung, requirements.txt, .env für Geheimnisse.
+
+50
+00:11:41.919 --> 00:11:48.785
+Zuletzt machst du mit argparse ein Tool daraus und schreibst einen pytest-Test für die Kernfunktion.
+
+51
+00:11:48.785 --> 00:11:52.080
+Zeitbox: neunzig Minuten für alle drei Schritte.
+
+52
+00:11:55.503 --> 00:11:58.399
+Vier Fehler kosten in diesem Modul am meisten.
+
+53
+00:11:58.399 --> 00:12:03.876
+Ohne virtuelle Umgebung läuft es erst mal, bis das nächste Projekt die Pakete zerstört.
+
+54
+00:12:03.876 --> 00:12:08.031
+Ohne Timeout hängt das Skript bei der ersten Netzwerkstörung ewig.
+
+55
+00:12:08.031 --> 00:12:11.619
+Secrets im Code landen früher oder später im Git-Verlauf.
+
+56
+00:12:11.619 --> 00:12:17.473
+Und ohne requirements.txt kannst du dein eigenes Projekt in drei Wochen nicht mehr nachbauen.
+
+57
+00:12:18.703 --> 00:12:20.734
+Drei Schritte für diese Woche.
+
+58
+00:12:20.734 --> 00:12:27.504
+Erste: Python installieren und die erste virtuelle Umgebung anlegen, das ist die Zwei-Minuten-Übung.
+
+59
+00:12:27.504 --> 00:12:35.492
+Zweite: Ein wiederkehrendes Büro-Skript bauen, zum Beispiel eine Excel einlesen, auswerten und das Ergebnis schreiben.
+
+60
+00:12:35.492 --> 00:12:40.569
+Dritte: requirements.txt und .env ergänzen und den Stand in Git einchecken.
+
+61
+00:12:40.569 --> 00:12:43.683
+Nächstes Spezialmodul: Node.js für Vibe Coder.
+
+1
+00:12:47.340 --> 00:12:50.877
+Willkommen zum Spezialmodul Node.js für Vibe Coder.
+
+2
+00:12:50.877 --> 00:12:57.741
+Node bringt JavaScript auf den Server, du schreibst also Frontend und Backend in derselben Sprache.
+
+3
+00:12:57.741 --> 00:13:05.785
+In diesem Modul lernst du npm, die wichtigsten Kernmodule, einen Server in zehn Zeilen und saubere Fehlerbehandlung.
+
+4
+00:13:05.785 --> 00:13:10.570
+Am Ende steht deine erste eigene JSON-API, bereit für echte Projekte.
+
+5
+00:13:11.773 --> 00:13:13.343
+Node in zehn Minuten.
+
+6
+00:13:13.343 --> 00:13:30.760
+Von nodejs.org kommt der Installer, node -v prüft die Version. node skript.js führt eine Datei aus, console.log schreibt in die Konsole. process.argv enthält die Aufrufparameter, damit machst du aus einem Skript ein kleines Werkzeug.
+
+7
+00:13:30.760 --> 00:13:34.273
+Mehr brauchst du für die ersten Schritte nicht.
+
+8
+00:13:35.507 --> 00:13:51.699
+npm ist das Herzstück jedes Node-Projekts. npm init minus y erzeugt die package.json, das Inhaltsverzeichnis deines Projekts. npm install lädt Pakete in node_modules und trägt sie in die Abhängigkeitsliste ein.
+
+9
+00:13:51.699 --> 00:14:08.817
+Unter scripts legst du eigene Befehle ab, npm run dev startet dann deinen Entwicklungsmodus. node_modules gehört nie ins Git, die package-lock.json hält alle exakten Versionen fest, damit jeder dein Projekt nachbauen kann.
+
+10
+00:14:10.040 --> 00:14:14.073
+Dasselbe Muster wie in Python, jetzt in Node: die .env-Datei.
+
+11
+00:14:14.073 --> 00:14:21.543
+Alle Geheimnisse, API-Schlüssel und Passwörter, stehen dort, das Paket dotenv lädt sie beim Start in process.env.
+
+12
+00:14:21.543 --> 00:14:27.427
+Die Datei kommt sofort in die gitignore, damit der Schlüssel nie in das Repository gerät.
+
+13
+00:14:27.427 --> 00:14:33.443
+Zieht das Projekt auf einen Server um, wird nur die .env angepasst, der Code bleibt gleich.
+
+14
+00:14:33.443 --> 00:14:37.740
+Die KI kennt dieses Muster und schreibt es auf Wunsch direkt mit.
+
+15
+00:14:38.973 --> 00:14:59.682
+Ein echter Server in zehn Zeilen, ganz ohne Installation. http.createServer nimmt jede Anfrage als Callback entgegen, du setzt Statuscode und Content-Type und schickst mit res.end die Antwort zurück. listen öffnet einen Port, im Browser erscheint unter localhost Port dreitausend dein Text.
+
+16
+00:14:59.682 --> 00:15:05.823
+Wer dieses Muster einmal verstanden hat, versteht auch, was Express später intern tut.
+
+17
+00:15:07.040 --> 00:15:28.792
+Dateien liest und schreibst du mit fs, am besten mit dem promises-Modul, dann wartet await sauber auf das Ergebnis. path.join setzt Pfade aus Bausteinen zusammen und funktioniert auf jedem Betriebssystem. __dirname ist der Ordner der aktuellen Datei, damit relative Pfade nicht verrutschen, wenn das Skript woanders startet.
+
+18
+00:15:28.792 --> 00:15:33.290
+Diese drei Werkzeuge lösen das klassische Windows-Linux-Pfad-Chaos.
+
+19
+00:15:34.507 --> 00:15:48.633
+Zwei Stile für Module, beide legal. require lädt synchron, ist der alte Klassiker und läuft ohne jede Einstellung. import mit export ist der moderne Standard und braucht den Eintrag type module in der package.json.
+
+20
+00:15:48.633 --> 00:15:53.320
+Der einzige Fehler, der hier zählt: beide Stile in einer Datei mischen.
+
+21
+00:15:53.320 --> 00:15:57.677
+Entscheide dich einmal pro Projekt für einen Stil und bleib dabei.
+
+22
+00:15:58.907 --> 00:16:06.275
+Der wichtigste Unterschied zu Python: Node läuft in einem einzigen Thread und bedient damit auch viele Anfragen gleichzeitig.
+
+23
+00:16:06.275 --> 00:16:08.869
+Das funktioniert nur, weil nichts blockiert.
+
+24
+00:16:08.869 --> 00:16:16.001
+Wartezeiten auf Dateien oder Netzwerk laufen nebenher, das Ergebnis kommt später als Callback oder als Promise mit await.
+
+25
+00:16:16.001 --> 00:16:21.837
+Die Regel daraus: Im Anfrage-Pfad gibt es keine langen Schleifen und keine synchronen Dateiaufrufe.
+
+26
+00:16:23.040 --> 00:16:26.461
+Der Server darf niemals mit einem Fehler abstürzen.
+
+27
+00:16:26.461 --> 00:16:42.827
+Jedes await bekommt ein try und ein catch, im Fehlerfall antwortet Status fünfhundert mit einer kurzen neutralen Meldung, statt den Prozess zu beenden. console.error schreibt den Kontext ins Log, damit du siehst, welcher Endpunkt betroffen war.
+
+28
+00:16:42.827 --> 00:16:48.730
+Denn unbehandelte Ausnahmen stoppen Node komplett, deshalb fängt man ganz oben alles ab.
+
+29
+00:16:49.940 --> 00:16:53.109
+Zwei Werkzeuge halten deine Prozesse in den Griff.
+
+30
+00:16:53.109 --> 00:16:58.815
+Nodemon läuft lokal und startet bei jeder Speicherung neu, kein manuelles Neustarten mehr.
+
+31
+00:16:58.815 --> 00:17:06.358
+Auf dem Server übernimmt pm2: Es hält die App am Leben, startet nach einem Crash automatisch neu und schreibt Logs mit.
+
+32
+00:17:06.358 --> 00:17:10.732
+Mit pm2 status und pm2 logs siehst du jederzeit, was dein Server tut.
+
+33
+00:17:10.732 --> 00:17:16.120
+Die Brücke nach Modul vierundfünfzig: dort geht es um Express, Proxys und Deployment.
+
+34
+00:17:17.340 --> 00:17:19.817
+Die drei häufigsten KI-Fehler in Node.
+
+35
+00:17:19.817 --> 00:17:25.815
+Erstens fehlendes await: die Antwort bleibt leer, weil niemand auf das Promise gewartet hat.
+
+36
+00:17:25.815 --> 00:17:33.899
+Zweitens blockierende Aufrufe: readFileSync im Anfrage-Pfad friert den gesamten Server ein, obwohl Node nie blockieren darf.
+
+37
+00:17:33.899 --> 00:17:40.809
+Drittens Callback-Chaos: tief verschachtelte Callbacks statt async und await, das lässt du direkt umbauen.
+
+38
+00:17:40.809 --> 00:17:46.350
+Prüfe immer die Node-Version und sieh mit console.log zwischendurch nach, wo es hakt.
+
+39
+00:17:47.573 --> 00:17:48.246
+Jetzt du.
+
+40
+00:17:48.246 --> 00:17:53.551
+Lege ein Projekt an mit npm init minus y und richte die .env-Datei ein.
+
+41
+00:17:53.551 --> 00:18:01.920
+Baue einen Server mit zwei Endpunkten: Status liefert einfach ok, Daten liefert ein JSON-Objekt aus einer Datei.
+
+42
+00:18:01.920 --> 00:18:09.767
+Zuletzt der Fehlerfall: Wenn die Datei fehlt, antwortet Status fünfhundert und die Meldung landet im Log.
+
+43
+00:18:09.767 --> 00:18:13.353
+Zeitbox: neunzig Minuten für alle drei Schritte.
+
+44
+00:18:16.773 --> 00:18:25.749
+Vier Fehler kosten in diesem Modul am meisten. node_modules im Git-Repository bläht alles auf, der Ordner gehört in die gitignore.
+
+45
+00:18:25.749 --> 00:18:39.213
+Port doppelt belegt bedeutet, dass noch ein alter Prozess läuft, den stoppen und erneut starten. dotenv vergessen macht jeden Schlüssel zu undefined, das Laden muss vor dem ersten Zugriff stehen.
+
+46
+00:18:39.213 --> 00:18:45.013
+Und JSON.parse ohne try und catch stoppt den Server beim ersten kaputten Datenpaket.
+
+47
+00:18:46.240 --> 00:18:48.413
+Drei Schritte für diese Woche.
+
+48
+00:18:48.413 --> 00:18:54.642
+Erste: Node installieren, ein Projekt anlegen und die package.json ins Git einchecken.
+
+49
+00:18:54.642 --> 00:19:01.813
+Zweite: Den Zehn-Zeilen-Server erweitern, ein eigener Endpunkt, der eine Datei als JSON ausliefert.
+
+50
+00:19:01.813 --> 00:19:08.911
+Dritte: try und catch ergänzen, die .env einrichten und mit nodemon den Entwicklungsmodus starten.
+
+51
+00:19:08.911 --> 00:19:13.040
+Nächstes Spezialmodul: Express und Proxys für Vibe Coder.
+
+1
+00:19:14.410 --> 00:19:18.147
+Willkommen zum Spezialmodul Express und Proxys für Vibe Coder.
+
+2
+00:19:18.147 --> 00:19:23.209
+Express ist das Mini-Framework zwischen der Anfrage des Browsers und deiner Antwort.
+
+3
+00:19:23.209 --> 00:19:29.417
+Warum du das brauchst: Jede LLM-API verlangt einen geheimen Schlüssel, und der gehört nie ins Frontend.
+
+4
+00:19:29.417 --> 00:19:32.611
+Ein kleiner Express-Server dazwischen löst genau das.
+
+5
+00:19:32.611 --> 00:19:39.180
+In diesem Modul bauen wir einen funktionierenden Proxy, klären CORS und enden mit einer Übung mit Rate-Limit.
+
+6
+00:19:42.610 --> 00:19:44.692
+Express in fünf Minuten.
+
+7
+00:19:44.692 --> 00:19:47.901
+Installieren mit npm install express.
+
+8
+00:19:47.901 --> 00:19:55.706
+Dann die App: const app gleich express, app.listen auf Port dreitausend, der Server läuft.
+
+9
+00:19:55.706 --> 00:20:03.859
+Die erste Route: app.get auf den Pfad Status, im Callback antwortet res.json mit einem Objekt.
+
+10
+00:20:03.859 --> 00:20:09.930
+Das ist das komplette Grundmuster, alles Weitere sind Varianten davon.
+
+11
+00:20:11.143 --> 00:20:13.419
+Routing bei Express folgt REST.
+
+12
+00:20:13.419 --> 00:20:20.686
+Das Verb steht an der Methode: get zum Lesen, post zum Anlegen, put zum Ändern, delete zum Löschen.
+
+13
+00:20:20.686 --> 00:20:25.824
+Dynamische Pfade wie produkte mit Doppelpunkt id landen in req.params.
+
+14
+00:20:25.824 --> 00:20:33.606
+Middleware sind Funktionen zwischen Anfrage und Route, express.json parst zum Beispiel den Anfrage-Körper.
+
+15
+00:20:33.606 --> 00:20:41.533
+Wichtig ist die Reihenfolge: Middleware läuft von oben nach unten, was zuerst steht, wird zuerst ausgeführt.
+
+16
+00:20:42.743 --> 00:20:47.113
+Hier wiederholt sich das wichtigste Sicherheitsprinzip des Kurses.
+
+17
+00:20:47.113 --> 00:20:53.072
+Der API-Schlüssel steht in der env-Datei und wird vom dotenv-Paket in process.env geladen.
+
+18
+00:20:53.072 --> 00:20:59.229
+Diese Variable existiert ausschließlich im Node-Prozess, sie taucht nie im Frontend-Code auf.
+
+19
+00:20:59.229 --> 00:21:04.195
+Denn alles, was in das Browser-Bundle kommt, ist öffentlich, ohne Ausnahme.
+
+20
+00:21:04.195 --> 00:21:10.087
+Der Browser fragt also deinen Server, und nur der Server trägt den Schlüssel zur LLM-API.
+
+21
+00:21:10.087 --> 00:21:12.603
+Das ist die gesamte Idee eines Proxys.
+
+22
+00:21:13.810 --> 00:21:15.776
+Drei Gründe für einen Proxy.
+
+23
+00:21:15.776 --> 00:21:22.165
+Erstens der Schlüssel: Er bleibt im Server, das Frontend kennt nur deinen eigenen Endpunkt.
+
+24
+00:21:22.165 --> 00:21:29.607
+Zweitens CORS: Fragt dein Server die LLM-API, gibt es keinen Browser-Ursprung und damit kein CORS-Problem.
+
+25
+00:21:29.607 --> 00:21:35.645
+Drittens die Bündelung: Logging, Rate-Limit und Cache sitzen an einer einzigen Stelle.
+
+26
+00:21:35.645 --> 00:21:43.930
+Ein Endpunkt bedient später Web-App, Handy und Skripte gleichermaßen, und davor kommt in Modul fünfzig noch der nginx.
+
+27
+00:21:45.143 --> 00:21:47.014
+Der Proxy selbst ist klein.
+
+28
+00:21:47.014 --> 00:21:51.311
+Eine post-Route nimmt die Frage des Nutzers als JSON entgegen.
+
+29
+00:21:51.311 --> 00:21:58.795
+Dann folgt ein fetch zur LLM-API, der Schlüssel kommt aus process.env, niemals aus dem Request des Browsers.
+
+30
+00:21:58.795 --> 00:22:04.824
+Du prüfst den Statuscode der Antwort und wandelst API-Fehler in eigene klare Meldungen.
+
+31
+00:22:04.824 --> 00:22:08.289
+Am Ende gibst du das Ergebnis mit res.json zurück.
+
+32
+00:22:08.289 --> 00:22:13.833
+Zwanzig Zeilen Logik schützen einen Schlüssel, der sonst für alle sichtbar wäre.
+
+33
+00:22:15.043 --> 00:22:16.530
+CORS schnell verstanden.
+
+34
+00:22:16.530 --> 00:22:23.900
+Ein Ursprung besteht aus Schema, Host und Port, und der Browser erlaubt Anfragen an andere Ursprünge nur mit Erlaubnis.
+
+35
+00:22:23.900 --> 00:22:32.694
+Vor der echten Anfrage kommt oft ein Preflight: Der Browser schickt eine OPTIONS-Anfrage, der Server muss mit den erlaubten Headern antworten.
+
+36
+00:22:32.694 --> 00:22:37.586
+Dein Proxy nimmt dir das alles ab, denn Server kennen keine Same-Origin-Policy.
+
+37
+00:22:37.586 --> 00:22:40.373
+Der Browser redet nur noch mit deinem Server.
+
+38
+00:22:41.577 --> 00:22:44.318
+Zwei Schutzschichten für den Geldbeutel.
+
+39
+00:22:44.318 --> 00:22:51.171
+Das Paket express-rate-limit begrenzt Anfragen pro IP und Zeitfenster, eine Zeile Middleware genügt.
+
+40
+00:22:51.171 --> 00:22:59.806
+Dazu der Cache: Identische Fragen landen zwischengespeichert in einer Map mit Ablaufzeit und kosten keinen zweiten API-Aufruf.
+
+41
+00:22:59.806 --> 00:23:08.647
+Beides zusammen drosselt die Kosten, bevor sie entstehen, und schützt den Server auch gegen Endlos-Schleifen im eigenen Frontend.
+
+42
+00:23:09.877 --> 00:23:11.713
+Fehler gehören zum Proxy-Design.
+
+43
+00:23:11.713 --> 00:23:20.322
+Dein Server übersetzt rohe API-Fehler in eigene verständliche Statuscodes, der Nutzer erfährt, was schiefläuft, aber nicht, welche API dahintersteckt.
+
+44
+00:23:20.322 --> 00:23:24.971
+Fehlermeldungen werden gesäubert, damit keine Header oder Schlüssel durchsickern.
+
+45
+00:23:24.971 --> 00:23:29.907
+Am Ende der Middleware-Kette steht eine zentrale Error-Middleware, die alles auffängt.
+
+46
+00:23:29.907 --> 00:23:35.187
+Und für jeden API-Aufruf gilt ein eigenes Zeitlimit, damit der Nutzer nie auf nichts wartet.
+
+47
+00:23:36.410 --> 00:23:41.205
+Wer Antworten wie im Chat Wort für Wort sehen will, nutzt Server-Sent Events.
+
+48
+00:23:41.205 --> 00:23:48.367
+Die LLM-API streamt ihre Antwort in kleinen Chunks, dein Proxy reicht diese Chunks als Events an den Browser durch.
+
+49
+00:23:48.367 --> 00:23:52.975
+Dazu gehört der Header text/event-stream und das Flushen nach jedem Chunk.
+
+50
+00:23:52.975 --> 00:23:58.268
+Der Aufwand ist deutlich kleiner als bei WebSockets und reicht für die meisten Fälle.
+
+51
+00:23:58.268 --> 00:24:02.690
+Die nächste Ausbaustufe wäre nginx als Reverse Proxy vor deinem Server.
+
+52
+00:24:03.910 --> 00:24:07.580
+Drei Fehler siehst du oft bei KI-geschriebenem Proxy-Code.
+
+53
+00:24:07.580 --> 00:24:12.833
+Erstens legt die KI den API-Aufruf gern direkt in den Frontend-Code, mit Schlüssel.
+
+54
+00:24:12.833 --> 00:24:15.554
+Das gehört sofort in den Server verschoben.
+
+55
+00:24:15.554 --> 00:24:21.503
+Zweitens fehlt manchmal das await beim fetch, dann bekommst du ein Promise-Objekt statt Daten.
+
+56
+00:24:21.503 --> 00:24:29.540
+Drittens versucht die KI, CORS im Frontend zu lösen, dort sind CORS-Header wirkungslos, sie gehören in die Antwort des Servers.
+
+57
+00:24:29.540 --> 00:24:33.400
+Prüfe immer auch die Fehler der API und baue Limits früh ein.
+
+58
+00:24:34.610 --> 00:24:35.224
+Jetzt du.
+
+59
+00:24:35.224 --> 00:24:41.638
+Lege ein Express-Projekt an, dotenv dazu, in die env-Datei kommt der Schlüssel deiner LLM-API.
+
+60
+00:24:41.638 --> 00:24:47.916
+Baue die post-Route Fragen: fetch zur API, Statuscode prüfen, Ergebnis als JSON zurückgeben.
+
+61
+00:24:47.916 --> 00:24:57.946
+Zuletzt das Rate-Limit von express-rate-limit einbauen und testen: Zu viele Anfragen müssen mit Status vierhundertneunundzwanzig abgewiesen werden.
+
+62
+00:24:57.946 --> 00:25:02.040
+Zeitbox: neunzig Minuten, Schritt zwei ist die Hälfte davon.
+
+63
+00:25:05.443 --> 00:25:07.283
+Vier Fehler aus der Praxis.
+
+64
+00:25:07.283 --> 00:25:15.394
+Der Schlüssel im Bundle: Auch importierte Konstanten landen im Frontend-Code, nur der Server darf den Schlüssel kennen.
+
+65
+00:25:15.394 --> 00:25:22.413
+Der doppelte Port: EADDRINUSE bedeutet, dass noch ein alter Prozess läuft, den stoppen und neu starten.
+
+66
+00:25:22.413 --> 00:25:30.114
+Der vergessene Preflight: OPTIONS muss ohne Schlüssel antworten können, sonst scheitert jede echte Anfrage vorab.
+
+67
+00:25:30.114 --> 00:25:38.633
+Und der verschluckte Fehler: Ein catch ohne Antwort lässt den Browser ins Timeout laufen, antworte immer, auch im Fehlerfall.
+
+68
+00:25:39.843 --> 00:25:41.836
+Drei Schritte für diese Woche.
+
+69
+00:25:41.836 --> 00:25:46.751
+Erste: Den Übungs-Proxy fertigstellen und gegen eine echte LLM-API testen.
+
+70
+00:25:46.751 --> 00:25:51.532
+Zweite: Härten mit Rate-Limit, Cache und der zentralen Error-Middleware.
+
+71
+00:25:51.532 --> 00:26:00.034
+Dritte: Das Projekt ins Git, pm2 aus dem Node-Modul notieren und dann Modul fünfzig öffnen, dort geht dein Server in Produktion.
+
+72
+00:26:00.034 --> 00:26:05.413
+Damit steht dein kompletter Backend-Stack: Sprache, Laufzeit, Server, Deployment.

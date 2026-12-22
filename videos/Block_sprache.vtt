@@ -1,0 +1,895 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.950
+Willkommen zum Deep-Dive über KI und Sprache.
+
+00:00:02.950 --> 00:00:05.057
+Wir gehen vier Teile durch:
+
+00:00:05.057 --> 00:00:08.849
+Grundlagen, Übersetzen, Lesen und Verstehen sowie Praxis und Grenzen.
+
+00:00:08.849 --> 00:00:18.120
+Du erfährst, wie gut KI welche Sprachen beherrscht, wie du Übersetzungen sicher prüfst und worauf du bei Datenschutz und Aussprache achten musst.
+
+00:00:18.720 --> 00:00:21.380
+Sprache können heißt vier Dinge.
+
+00:00:21.380 --> 00:00:21.912
+Verstehen:
+
+00:00:21.912 --> 00:00:25.103
+lesen, zusammenfassen, Ton und Absicht erkennen.
+
+00:00:25.103 --> 00:00:25.635
+Übersetzen:
+
+00:00:25.635 --> 00:00:30.423
+Inhalt, Stil und Fachbegriffe in eine andere Sprache übertragen.
+
+00:00:30.423 --> 00:00:30.955
+Erzeugen:
+
+00:00:30.955 --> 00:00:34.147
+neue Texte in mehreren Sprachen schreiben.
+
+00:00:34.147 --> 00:00:36.275
+Und Sprechen und Hören:
+
+00:00:36.275 --> 00:00:38.402
+transkribieren, vorlesen, live übersetzen.
+
+00:00:38.402 --> 00:00:43.190
+Jede dieser Fähigkeiten ist in jeder Sprache unterschiedlich gut.
+
+00:00:43.790 --> 00:00:45.108
+Teil eins:
+
+00:00:45.108 --> 00:00:45.767
+Grundlagen.
+
+00:00:45.767 --> 00:00:50.380
+Wie Mehrsprachigkeit entsteht und wo sie endet.
+
+00:00:50.980 --> 00:00:56.649
+Ein Sprachmodell lernt Sprachen nicht aus einem Wörterbuch, sondern aus riesigen Textmengen.
+
+00:00:56.649 --> 00:00:59.956
+Wo viel Text existiert, ist es stark.
+
+00:00:59.956 --> 00:01:02.791
+Wo wenig existiert, wird es unsicher.
+
+00:01:02.791 --> 00:01:04.681
+Vier Begriffe helfen dir:
+
+00:01:04.681 --> 00:01:10.350
+Trainingsdaten, Token, die Übertragung von Wissen zwischen Sprachen und Englisch als Brücke.
+
+00:01:10.950 --> 00:01:12.352
+Was zeigen Studien?
+
+00:01:12.352 --> 00:01:25.899
+Bei einem Test mit Lettisch und der kleinen afrikanischen Sprache Giriama erreichte ein Spitzenmodell auf Englisch gut zweiundneunzig Prozent, auf Lettisch knapp neunundachtzig und auf Giriama gut siebzig Prozent.
+
+00:01:25.899 --> 00:01:32.907
+Ein anderer, schwererer Test zeigt über siebzig Prozent auf Englisch, aber rund vierzig auf Suaheli.
+
+00:01:32.907 --> 00:01:33.374
+Wichtig:
+
+00:01:33.374 --> 00:01:38.980
+Wie groß die Lücke ist, hängt von Sprache, Test und Modell ab.
+
+00:01:39.580 --> 00:01:41.531
+Warum liegt Englisch vorn?
+
+00:01:41.531 --> 00:01:45.921
+Erstens gibt es im Netz weit mehr englischen Text.
+
+00:01:45.921 --> 00:01:49.823
+Zweitens entstehen die meisten Tests zuerst auf Englisch.
+
+00:01:49.823 --> 00:01:56.651
+Und drittens beschreiben Forscher, dass Modelle fremde Eingaben intern oft über englisch-ähnliche Darstellungen verarbeiten.
+
+00:01:56.651 --> 00:02:03.480
+Deshalb wirken Fehler in kleinen Sprachen oft wie Fehler einer Übersetzung aus dem Englischen.
+
+00:02:04.080 --> 00:02:06.774
+Ein unterschätztes Thema ist die Token-Steuer.
+
+00:02:06.774 --> 00:02:11.714
+Dieselbe Aufgabe braucht in vielen Sprachen mehr Token als auf Englisch.
+
+00:02:11.714 --> 00:02:18.899
+Bei den zwanzig größten Sprachen im Netz sind es nach einer Studie das Eineinhalbfache bis Fünffache.
+
+00:02:18.899 --> 00:02:24.737
+Über zweihundert Sprachen gerechnet, steigt der Faktor bei einem Modell bis zum Siebzehnfachen.
+
+00:02:24.737 --> 00:02:30.126
+Mehr Token heißt höhere Kosten, längere Wartezeit und weniger Platz im Kontextfenster.
+
+00:02:30.126 --> 00:02:32.820
+Die Werte schwanken je nach Tokenizer.
+
+00:02:33.420 --> 00:02:34.758
+Teil zwei:
+
+00:02:34.758 --> 00:02:35.427
+Übersetzen.
+
+00:02:35.427 --> 00:02:38.102
+KI, DeepL oder Mensch:
+
+00:02:38.102 --> 00:02:39.440
+wann was.
+
+00:02:40.040 --> 00:02:43.612
+Wer übersetzt besser, KI, DeepL oder ein Mensch?
+
+00:02:43.612 --> 00:02:44.505
+Studien zeigen:
+
+00:02:44.505 --> 00:02:47.631
+Die besten Systeme liegen oft dicht beieinander.
+
+00:02:47.631 --> 00:02:52.989
+Beim Vergleich ganzer Dokumente bewerteten Profis die meisten Textstellen als gleich gut.
+
+00:02:52.989 --> 00:02:59.687
+Bei einem Wettbewerb lag für Englisch nach Deutsch sogar ein System vor der menschlichen Vorlage.
+
+00:02:59.687 --> 00:03:02.366
+Herstellertests solltest du mit Vorsicht lesen.
+
+00:03:02.366 --> 00:03:03.259
+Meine Faustregel:
+
+00:03:03.259 --> 00:03:05.939
+Für Entwürfe reichen KI oder DeepL.
+
+00:03:05.939 --> 00:03:08.618
+Für Veröffentlichung braucht es einen Muttersprachler.
+
+00:03:08.618 --> 00:03:12.190
+Und für Verträge und Behörden eine beglaubigte Übersetzung.
+
+00:03:12.790 --> 00:03:15.295
+So sieht ein guter Prompt aus.
+
+00:03:15.295 --> 00:03:19.053
+Du nennst Ausgangs- und Zielsprache, hier Spanisch für Lateinamerika.
+
+00:03:19.053 --> 00:03:21.976
+Du legst Zielgruppe, Anrede und Ton fest.
+
+00:03:21.976 --> 00:03:28.239
+Du gibst ein verbindliches Glossar vor, in dem etwa das Wort Skill nicht übersetzt wird.
+
+00:03:28.239 --> 00:03:30.744
+Zahlen, Namen und Links bleiben unverändert.
+
+00:03:30.744 --> 00:03:35.337
+Und am Ende lässt du dir eine Liste unsicherer Stellen ausgeben.
+
+00:03:35.337 --> 00:03:38.260
+Sie zeigt dir, wo du hinschauen musst.
+
+00:03:38.860 --> 00:03:40.826
+Qualitätskontrolle in vier Schritten.
+
+00:03:40.826 --> 00:03:42.300
+Erstens die Rückübersetzung:
+
+00:03:42.300 --> 00:03:46.722
+Du lässt zurück in die Ausgangssprache übersetzen und vergleichst.
+
+00:03:46.722 --> 00:03:48.197
+Das findet Auslassungen.
+
+00:03:48.197 --> 00:03:53.111
+Zweitens ein zweites Modell als Prüfer, das nur Fehler meldet.
+
+00:03:53.111 --> 00:03:54.585
+Drittens ein Glossar-Check:
+
+00:03:54.585 --> 00:03:57.042
+Alle Pflichtbegriffe müssen exakt vorkommen.
+
+00:03:57.042 --> 00:04:00.482
+Und viertens eine Stichprobe durch einen Muttersprachler.
+
+00:04:00.482 --> 00:04:03.430
+Schiefe Töne findet nur ein Mensch.
+
+00:04:04.030 --> 00:04:05.524
+Typische Fehler sind:
+
+00:04:05.524 --> 00:04:14.987
+Eigennamen, Zahlen und Datumsformate, die Wahl zwischen Du und Sie, Fachbegriffe, mehrdeutige Wörter, ausgelassene Sätze, falsche Freunde und Geschlechterformen.
+
+00:04:14.987 --> 00:04:18.474
+Mit einer Checkliste sind sie schnell gefunden.
+
+00:04:18.474 --> 00:04:21.960
+Ungeprüft stehen sie später auf deiner Webseite.
+
+00:04:22.560 --> 00:04:25.927
+Bei Dokumenten behandelst du Layout und Text getrennt.
+
+00:04:25.927 --> 00:04:29.295
+Erst Text extrahieren, dann übersetzen, dann neu setzen.
+
+00:04:29.295 --> 00:04:31.820
+Bei Untertiteln bleiben die Zeitmarken erhalten.
+
+00:04:31.820 --> 00:04:35.608
+Übersetzter Text ist oft länger, prüfe also die Zeilenlänge.
+
+00:04:35.608 --> 00:04:41.080
+Auch Layouts brauchen Platz, denn Deutsch und Spanisch werden häufig länger als Englisch.
+
+00:04:41.080 --> 00:04:45.710
+Teste die fertige Datei im Player und nicht nur den Text.
+
+00:04:46.310 --> 00:04:47.759
+Teil drei:
+
+00:04:47.759 --> 00:04:49.933
+Lesen und Verstehen.
+
+00:04:49.933 --> 00:04:54.280
+Fremdtexte, Ton, Schrift und gesprochene Sprache.
+
+00:04:54.880 --> 00:04:57.584
+Fremdsprachige Texte kannst du zusammenfassen lassen.
+
+00:04:57.584 --> 00:05:00.738
+Lies wichtige Stellen aber im Original nach.
+
+00:05:00.738 --> 00:05:06.597
+Bitte das Modell, Stellen wörtlich zu zitieren, dann kannst du sie selbst vergleichen.
+
+00:05:06.597 --> 00:05:10.652
+Zitate und Zahlen prüfst du immer an der Quelle.
+
+00:05:10.652 --> 00:05:16.060
+Bei Verträgen und Bescheiden hilft KI beim Verstehen, ersetzt aber keine Rechtsberatung.
+
+00:05:16.660 --> 00:05:18.415
+Beim Interpretieren gilt:
+
+00:05:18.415 --> 00:05:29.530
+Hauptaussage und Struktur, formelle Texte und gängige Redewendungen meistert KI meist solide, vor allem bei Sprachen mit vielen Daten.
+
+00:05:29.530 --> 00:05:39.475
+Fehleranfällig sind Ironie und Sarkasmus, Subtext und Kulturbezug, Dialekt und Umgangssprache sowie kleine Sprachen und gemischte Sprachen.
+
+00:05:39.475 --> 00:05:44.740
+Gerade hier wirkt KI sicher und liegt trotzdem daneben.
+
+00:05:45.340 --> 00:05:47.670
+Auch Bilder lassen sich lesen:
+
+00:05:47.670 --> 00:05:50.000
+Screenshots, Schilder, Scans und Handschrift.
+
+00:05:50.000 --> 00:05:56.057
+Bei Druckschrift in fremden Schriftsystemen wie Chinesisch, Arabisch oder Kyrillisch klappt das gut.
+
+00:05:56.057 --> 00:05:59.785
+Bei Handschrift und alten Schriften wird es unsicher.
+
+00:05:59.785 --> 00:06:03.978
+Wichtige Zahlen und Namen prüfst du im Bild selbst.
+
+00:06:03.978 --> 00:06:07.240
+Ein sauberer Scan schlägt ein schlechtes Foto.
+
+00:06:07.840 --> 00:06:12.817
+Bei gesprochener Sprache sind Akzente, Fachwörter und Sprecherwechsel die Schwachstellen.
+
+00:06:12.817 --> 00:06:15.306
+Gib Namen vorab als Liste.
+
+00:06:15.306 --> 00:06:21.279
+Live-Übersetzung ist gut für Alltag und Reise, macht aber bei Fachgesprächen Fehler.
+
+00:06:21.279 --> 00:06:26.754
+Bei der Sprachausgabe werden Eigennamen, Abkürzungen und Zahlen oft falsch gesprochen.
+
+00:06:26.754 --> 00:06:30.238
+Schreibe Zahlen aus und notiere Namen lautschriftlich.
+
+00:06:30.238 --> 00:06:32.727
+Ein Beispiel aus diesem Kurs:
+
+00:06:32.727 --> 00:06:36.709
+Das Wort Vibe klingt je nach Stimme falsch.
+
+00:06:36.709 --> 00:06:38.700
+Anhören gehört zur Qualitätskontrolle.
+
+00:06:39.300 --> 00:06:44.209
+Beim mehrsprachigen Erzeugen geht es um Lokalisierung, nicht um Wörtlichkeit.
+
+00:06:44.209 --> 00:06:48.135
+Beispiele, Redewendungen und Humor werden ans Land angepasst.
+
+00:06:48.135 --> 00:06:53.535
+Datum, Währung, Maße, Dezimalzeichen und Anrede folgen den Regeln vor Ort.
+
+00:06:53.535 --> 00:06:56.971
+Und rechtliche Hinweise prüfst du je Land.
+
+00:06:56.971 --> 00:07:02.370
+Ein lokalisierter Text soll aussehen, als wäre er dort geschrieben worden.
+
+00:07:02.970 --> 00:07:04.812
+Teil vier:
+
+00:07:04.812 --> 00:07:07.575
+Praxis und Grenzen.
+
+00:07:07.575 --> 00:07:12.180
+Workflow, Datenschutz, Verzerrung und Barrierefreiheit.
+
+00:07:12.780 --> 00:07:18.547
+So sieht ein Workflow für mehrsprachiges Kursmaterial aus.
+
+00:07:18.547 --> 00:07:19.268
+Eins:
+
+00:07:19.268 --> 00:07:25.036
+Die deutsche Quelle sichern und die Version festhalten.
+
+00:07:25.036 --> 00:07:25.757
+Zwei:
+
+00:07:25.757 --> 00:07:32.245
+Ein Glossar mit Pflichtbegriffen und Namen anlegen, mit Aussprache.
+
+00:07:32.245 --> 00:07:32.966
+Drei:
+
+00:07:32.966 --> 00:07:37.291
+Übersetzen, mit Zielgruppe, Anrede und Ton.
+
+00:07:37.291 --> 00:07:38.012
+Vier:
+
+00:07:38.012 --> 00:07:42.338
+Prüfen, per Rückübersetzung, Zweitmodell und Glossar-Check.
+
+00:07:42.338 --> 00:07:43.059
+Fünf:
+
+00:07:43.059 --> 00:07:46.664
+Eine Stichprobe durch einen Muttersprachler.
+
+00:07:46.664 --> 00:07:47.384
+Sechs:
+
+00:07:47.384 --> 00:07:48.826
+Die Freigabe.
+
+00:07:48.826 --> 00:07:51.710
+Veröffentlicht wird erst danach.
+
+00:07:52.310 --> 00:07:53.631
+Datenschutz zuerst.
+
+00:07:53.631 --> 00:08:00.894
+Vertrauliche Texte, Verträge und Personendaten gehören nicht in beliebige externe Dienste.
+
+00:08:00.894 --> 00:08:09.478
+Prüfe vorher Vertrag und Speicherung, und ob Eingaben für das Training genutzt werden.
+
+00:08:09.478 --> 00:08:12.780
+Oder nimm ein lokales Modell.
+
+00:08:13.380 --> 00:08:30.812
+Verzerrung entsteht, weil Standardsprache und Mehrheitskultur dominieren, weil oft die männliche Form als Standard gewählt wird, weil kleine Sprachen weniger Daten haben und weil viele Beispiele aus dem englischen Raum stammen.
+
+00:08:30.812 --> 00:08:32.499
+Du kannst gegensteuern.
+
+00:08:32.499 --> 00:08:36.435
+Lege Zielgruppe und Gender-Regel im Prompt fest.
+
+00:08:36.435 --> 00:08:39.247
+Verlange Beispiele aus dem Zielland.
+
+00:08:39.247 --> 00:08:42.621
+Lass eine Stichprobe von Betroffenen prüfen.
+
+00:08:42.621 --> 00:08:44.870
+Und kennzeichne maschinelle Übersetzung.
+
+00:08:45.470 --> 00:09:00.707
+Zur Barrierefreiheit gehören Untertitel für jedes Video, auch in den Zielsprachen, Einfache Sprache mit kurzen Sätzen und bekannten Wörtern sowie Sprachausgabe mit geprüfter Aussprache.
+
+00:09:00.707 --> 00:09:04.516
+KI kann vereinfachen, ein Mensch prüft.
+
+00:09:04.516 --> 00:09:08.960
+Gute Barrierefreiheit hilft allen, nicht nur Betroffenen.
+
+00:09:09.560 --> 00:09:11.487
+Zum Schluss die Checkliste.
+
+00:09:11.487 --> 00:09:12.932
+Prüfe das Sprachpaar.
+
+00:09:12.932 --> 00:09:14.859
+Halte ein Glossar bereit.
+
+00:09:14.859 --> 00:09:17.267
+Lege Zielgruppe und Anrede fest.
+
+00:09:17.267 --> 00:09:20.639
+Nutze die Rückübersetzung und ein zweites Modell.
+
+00:09:20.639 --> 00:09:22.566
+Kontrolliere Zahlen und Namen.
+
+00:09:22.566 --> 00:09:24.493
+Lass einen Muttersprachler prüfen.
+
+00:09:24.493 --> 00:09:25.938
+Kläre den Datenschutz.
+
+00:09:25.938 --> 00:09:31.237
+Und veröffentliche nichts, was kein Mensch in der Zielsprache gesehen hat.
+
+00:09:31.237 --> 00:09:32.200
+Viel Erfolg.
+
+00:09:33.040 --> 00:09:36.212
+Willkommen zum Deep-Dive über KI und Mathematik.
+
+00:09:36.212 --> 00:09:39.383
+Es geht um Rechnen, Naturwissenschaft und Forschung.
+
+00:09:39.383 --> 00:09:41.648
+Wir gehen vier Teile durch:
+
+00:09:41.648 --> 00:09:47.085
+wie KI rechnet, wie du verlässlich rechnest, Naturwissenschaft und Praxis mit Grenzen.
+
+00:09:47.085 --> 00:09:50.710
+Am Ende steht eine Checkliste für sichere Ergebnisse.
+
+00:09:51.310 --> 00:09:52.790
+Die Kernaussage vorweg:
+
+00:09:52.790 --> 00:09:55.751
+Ein Sprachmodell sagt wahrscheinlichen Text voraus.
+
+00:09:55.751 --> 00:10:00.686
+Es rechnet nicht, es schreibt Rechnungen auf, die richtig aussehen.
+
+00:10:00.686 --> 00:10:05.621
+Das ändert sich erst, sobald das Modell ein Werkzeug benutzt:
+
+00:10:05.621 --> 00:10:08.088
+Code, einen Taschenrechner oder Computer-Algebra.
+
+00:10:08.088 --> 00:10:09.075
+Darum gilt:
+
+00:10:09.075 --> 00:10:14.010
+KI plant, KI erklärt, ein Werkzeug rechnet, und du prüfst.
+
+00:10:14.610 --> 00:10:15.677
+Teil eins:
+
+00:10:15.677 --> 00:10:17.278
+Wie KI rechnet.
+
+00:10:17.278 --> 00:10:20.480
+Stärken, Schwächen und was Studien zeigen.
+
+00:10:21.080 --> 00:10:23.565
+Warum patzt KI beim Rechnen?
+
+00:10:23.565 --> 00:10:25.553
+Erstens bei langen Zahlen:
+
+00:10:25.553 --> 00:10:30.524
+Je mehr Stellen, desto häufiger Fehler, sogar bei einfacher Addition.
+
+00:10:30.524 --> 00:10:32.512
+Zweitens bei vielen Schritten:
+
+00:10:32.512 --> 00:10:37.482
+Ein kleiner Fehler früh zieht sich durch die ganze Rechnung.
+
+00:10:37.482 --> 00:10:39.967
+Drittens bei Rundung und Einheiten.
+
+00:10:39.967 --> 00:10:43.447
+Und viertens bei Textaufgaben mit versteckten Annahmen.
+
+00:10:43.447 --> 00:10:45.932
+Das Ergebnis klingt trotzdem überzeugend.
+
+00:10:45.932 --> 00:10:47.920
+Deshalb ist Prüfen Pflicht.
+
+00:10:48.520 --> 00:10:49.934
+Was zeigen Studien?
+
+00:10:49.934 --> 00:10:54.646
+Die Genauigkeit bei Addition sinkt mit der Länge der Zahlen.
+
+00:10:54.646 --> 00:11:01.715
+Mit einem Code-Werkzeug sinken Rechenfehler, aber Denkfehler nehmen zu, eine Studie nennt das Tool-Induced Myopia.
+
+00:11:01.715 --> 00:11:04.542
+Werkzeuge liefern manchmal still falsche Ergebnisse.
+
+00:11:04.542 --> 00:11:12.554
+Und bei dem Benchmark FrontierMath mit dreihundert Forschungsaufgaben lösten die besten Modelle zum Start unter zwei Prozent.
+
+00:11:12.554 --> 00:11:18.680
+Aktuelle Spitzenwerte schwanken je nach Quelle, sieh also direkt bei Epoch AI nach.
+
+00:11:19.280 --> 00:11:20.199
+Selbstsicherheit täuscht.
+
+00:11:20.199 --> 00:11:23.416
+Falsche Antworten klingen genauso überzeugend wie richtige.
+
+00:11:23.416 --> 00:11:28.470
+Ein langer, sauberer Rechenweg ist kein Beweis, dass das Ergebnis stimmt.
+
+00:11:29.070 --> 00:11:30.813
+Die Faustregel lautet:
+
+00:11:30.813 --> 00:11:33.137
+KI plant und erklärt.
+
+00:11:33.137 --> 00:11:34.880
+Ein Werkzeug rechnet.
+
+00:11:34.880 --> 00:11:37.204
+Du prüfst die Plausibilität.
+
+00:11:37.204 --> 00:11:40.689
+Als Werkzeuge kommen vier in Frage:
+
+00:11:40.689 --> 00:11:47.080
+Code ausführen, Computer-Algebra, eine Tabelle und ein zweiter Weg zur Gegenprobe.
+
+00:11:47.680 --> 00:11:49.290
+Teil zwei:
+
+00:11:49.290 --> 00:11:50.900
+Verlässlich rechnen.
+
+00:11:50.900 --> 00:11:54.120
+Werkzeuge, Gegenproben und Plausibilität.
+
+00:11:54.720 --> 00:11:56.972
+Viele Assistenten führen Python aus.
+
+00:11:56.972 --> 00:11:59.224
+Du siehst Code und Ergebnis.
+
+00:11:59.224 --> 00:12:05.078
+In einem Notebook wie Jupyter oder Colab ist alles nachvollziehbar, wiederholbar und speicherbar.
+
+00:12:05.078 --> 00:12:06.880
+Lies immer den Code.
+
+00:12:06.880 --> 00:12:11.834
+Ein Werkzeug rechnet richtig, aber nur das, was im Code steht.
+
+00:12:11.834 --> 00:12:17.688
+Studien zeigen, dass sich Fehler mit Werkzeug von der Arithmetik zur Logik verlagern.
+
+00:12:17.688 --> 00:12:19.940
+Prüfe darum auch den Ansatz.
+
+00:12:20.540 --> 00:12:23.286
+Für exakte Mathematik gibt es Computer-Algebra.
+
+00:12:23.286 --> 00:12:31.982
+Wolfram bietet einen Cloud-Dienst für MCP mit API-Schlüssel, einen Connector für Claude und eine lokale Variante mit eigener Engine.
+
+00:12:31.982 --> 00:12:36.558
+An Wolfram gehen nur die Anfragen, die das Modell stellt.
+
+00:12:36.558 --> 00:12:40.220
+SymPy ist eine freie Python-Bibliothek für symbolische Mathematik:
+
+00:12:40.220 --> 00:12:41.593
+Brüche, Gleichungen, Ableitungen.
+
+00:12:41.593 --> 00:12:42.508
+Der Vorteil:
+
+00:12:42.508 --> 00:12:48.916
+Ein Drittel bleibt ein Drittel und wird nicht zu null Komma drei drei drei.
+
+00:12:48.916 --> 00:12:53.950
+Preise und Bedingungen von Wolfram prüfst du vorher auf deren Seite.
+
+00:12:54.550 --> 00:12:56.829
+Ein kleines Beispiel mit SymPy.
+
+00:12:56.829 --> 00:12:59.563
+Du importierst Symbole, löse und Rational.
+
+00:12:59.563 --> 00:13:06.400
+Die Gleichung x Quadrat minus fünf x plus sechs ergibt die Lösungen zwei und drei.
+
+00:13:06.400 --> 00:13:10.502
+Ein Drittel plus ein Sechstel ergibt exakt ein Halb.
+
+00:13:10.502 --> 00:13:14.604
+Bitte die KI, solchen Code zu schreiben und auszuführen.
+
+00:13:14.604 --> 00:13:18.250
+Dann ist das Ergebnis berechnet und nicht erraten.
+
+00:13:18.850 --> 00:13:24.560
+Du kannst dir auch einen eigenen Rechner bauen, eine kleine HTML-Seite mit JavaScript.
+
+00:13:24.560 --> 00:13:26.317
+Sie rechnet unabhängig nach.
+
+00:13:26.317 --> 00:13:29.392
+Zwei Eingabefelder, ein Knopf und ein Ergebnisfeld.
+
+00:13:29.392 --> 00:13:32.905
+BigInt verhindert Rundungsfehler bei sehr großen ganzen Zahlen.
+
+00:13:32.905 --> 00:13:41.690
+So hast du eine Gegenprobe, die nicht vom Sprachmodell abhängt, und sie lässt sich für Brüche, Prozente oder Umrechnungen erweitern.
+
+00:13:42.290 --> 00:13:44.086
+Prüfe auf zwei Wegen.
+
+00:13:44.086 --> 00:13:47.230
+Das Modell rechnet, ein Werkzeug rechnet unabhängig.
+
+00:13:47.230 --> 00:13:50.823
+Weichen die Ergebnisse ab, ist das ein Alarm.
+
+00:13:50.823 --> 00:13:56.212
+Ein zweites Modell kann als Prüfer dienen, eine Tabelle als dritte Probe.
+
+00:13:56.212 --> 00:13:57.560
+Dazu kommen Plausibilitätschecks:
+
+00:13:57.560 --> 00:13:58.907
+Stimmt die Größenordnung?
+
+00:13:58.907 --> 00:14:00.254
+Stimmen die Einheiten?
+
+00:14:00.254 --> 00:14:04.745
+Funktioniert die Rechnung bei null, eins und sehr großen Werten?
+
+00:14:04.745 --> 00:14:07.440
+Und klappt die Probe durch Einsetzen?
+
+00:14:08.040 --> 00:14:10.010
+Teil drei:
+
+00:14:10.010 --> 00:14:10.995
+Naturwissenschaft.
+
+00:14:10.995 --> 00:14:15.920
+Physik, Statistik, Neurowissenschaft und Quellen.
+
+00:14:16.520 --> 00:14:21.614
+In Physik, Chemie und Biologie fängt die Dimensionsanalyse viele Fehler.
+
+00:14:21.614 --> 00:14:24.670
+Passen die Einheiten auf beiden Seiten?
+
+00:14:24.670 --> 00:14:29.763
+Gib Ergebnisse mit Messunsicherheit an, nicht als scheinbar genaue Zahl.
+
+00:14:29.763 --> 00:14:35.366
+Kleine Messfehler addieren sich, lass sie berechnen und prüfe die Annahmen.
+
+00:14:35.366 --> 00:14:37.404
+KI erklärt Zusammenhänge gut.
+
+00:14:37.404 --> 00:14:40.460
+Zahlen kommen aus Werkzeug und Messung.
+
+00:14:41.060 --> 00:14:48.595
+In der Statistik erklärt KI Verfahren gut, wählt aber oft den falschen Test, wenn die Annahmen unklar sind.
+
+00:14:48.595 --> 00:14:52.781
+Größe und Auswahl der Stichprobe entscheiden, nicht nur der Mittelwert.
+
+00:14:52.781 --> 00:14:57.805
+Speichere Auswertungen immer mit Code und Daten, damit du sie wiederholen kannst.
+
+00:14:57.805 --> 00:14:59.061
+Und merke dir:
+
+00:14:59.061 --> 00:15:03.247
+Ein p-Wert ist nicht die Wahrscheinlichkeit, dass die Hypothese stimmt.
+
+00:15:03.247 --> 00:15:05.340
+Das ist die häufigste Fehlinterpretation.
+
+00:15:05.940 --> 00:15:14.101
+In der Neurowissenschaft hilft KI, Literatur zusammenzufassen, Daten und Bildgebung auszuwerten und Begriffe zu erklären.
+
+00:15:14.101 --> 00:15:18.453
+Vorsicht beim Vergleich von Gehirn und neuronalem Netz.
+
+00:15:18.453 --> 00:15:21.717
+Das ist eine Analogie, kein Beweis.
+
+00:15:21.717 --> 00:15:23.893
+Und bei Medizin gilt:
+
+00:15:23.893 --> 00:15:27.702
+keine Diagnosen und keine Therapieempfehlungen aus KI-Antworten.
+
+00:15:27.702 --> 00:15:31.510
+Dafür gibt es Ärztinnen, Ärzte und Leitlinien.
+
+00:15:32.110 --> 00:15:35.158
+Ein wichtiges Thema sind erfundene Quellen.
+
+00:15:35.158 --> 00:15:45.824
+Eine frühe Studie fand, dass fünfundfünfzig Prozent der Zitate von GPT drei Komma fünf erfunden waren, bei GPT vier achtzehn Prozent.
+
+00:15:45.824 --> 00:15:51.920
+Ein Test mit dreizehn Modellen zeigte Halluzinationsraten zwischen vierzehn und fünfundneunzig Prozent.
+
+00:15:51.920 --> 00:16:02.586
+Eine Auswertung von zweieinhalb Millionen Arbeiten deutet auf mehr nicht existierende Referenzen seit der KI-Welle hin, das ist aber ein Preprint.
+
+00:16:02.586 --> 00:16:06.650
+Prüfe jede Quelle selbst, mit Titel und DOI.
+
+00:16:07.250 --> 00:16:14.096
+In der Forschung ist KI ein Werkzeug für Ideen, Literatur, Code und Daten.
+
+00:16:14.096 --> 00:16:17.255
+Die Verantwortung bleibt bei den Forschenden.
+
+00:16:17.255 --> 00:16:23.048
+Beispiele wie Strukturvorhersage, Materialsuche oder Beweisassistenten nennst du nur mit Primärquelle.
+
+00:16:23.048 --> 00:16:28.314
+Benchmarks wie FrontierMath testen Forschungsmathematik und werden laufend neu aufgelegt.
+
+00:16:28.314 --> 00:16:32.000
+Gib Zahlen deshalb immer mit Datum an.
+
+00:16:32.600 --> 00:16:34.374
+Teil vier:
+
+00:16:34.374 --> 00:16:37.035
+Praxis und Grenzen.
+
+00:16:37.035 --> 00:16:41.470
+Workflow, Prompt-Muster, Grenzen und Checkliste.
+
+00:16:42.070 --> 00:16:45.472
+Der Workflow in sechs Schritten.
+
+00:16:45.472 --> 00:16:46.153
+Eins:
+
+00:16:46.153 --> 00:16:50.916
+Aufgabe klären, mit Ziel, Einheiten und Genauigkeit.
+
+00:16:50.916 --> 00:16:51.596
+Zwei:
+
+00:16:51.596 --> 00:16:52.957
+Annahmen nennen.
+
+00:16:52.957 --> 00:16:53.638
+Drei:
+
+00:16:53.638 --> 00:16:59.081
+ein Werkzeug rechnen lassen, per Code oder Computer-Algebra.
+
+00:16:59.081 --> 00:16:59.762
+Vier:
+
+00:16:59.762 --> 00:17:03.844
+eine Gegenprobe auf einem zweiten Weg.
+
+00:17:03.844 --> 00:17:04.525
+Fünf:
+
+00:17:04.525 --> 00:17:07.927
+Plausibilität prüfen, Größenordnung und Einheiten.
+
+00:17:07.927 --> 00:17:08.607
+Sechs:
+
+00:17:08.607 --> 00:17:12.690
+dokumentieren, mit Code, Daten und Version.
+
+00:17:13.290 --> 00:17:16.738
+Vier Prompt-Muster reichen für den Alltag.
+
+00:17:16.738 --> 00:17:20.760
+Zeige jeden Rechenschritt und die verwendete Formel.
+
+00:17:20.760 --> 00:17:26.506
+Schreibe Python-Code, führe ihn aus und zeige Code und Ergebnis.
+
+00:17:26.506 --> 00:17:31.103
+Nenne alle Annahmen und Einheiten, bevor du rechnest.
+
+00:17:31.103 --> 00:17:31.678
+Und:
+
+00:17:31.678 --> 00:17:35.700
+Prüfe dein Ergebnis auf einem zweiten Weg.
+
+00:17:36.300 --> 00:17:40.171
+Auf diese Fehlerquellen denkt man selten:
+
+00:17:40.171 --> 00:17:53.718
+Dezimalkomma gegen Punkt, Rundung, Einheiten, fehlerhafte Eingabedaten, irreführende Diagramme, Version und Zufallswert, Fachbegriffe und die Kosten von Denkmodellen, die länger rechnen.
+
+00:17:53.718 --> 00:17:55.653
+Und denk daran:
+
+00:17:55.653 --> 00:17:58.234
+Müll rein, Müll raus.
+
+00:17:58.234 --> 00:18:05.330
+Wenn die Eingangsdaten falsch sind, hilft auch das beste Werkzeug nicht.
+
+00:18:05.930 --> 00:18:07.900
+Zu den Grenzen.
+
+00:18:07.900 --> 00:18:14.469
+Bei Medizin, Dosierung, Statik oder Elektrik ersetzt KI keine Fachperson.
+
+00:18:14.469 --> 00:18:17.096
+Prüfe Ergebnisse immer unabhängig.
+
+00:18:17.096 --> 00:18:20.380
+Die Verantwortung bleibt beim Menschen.
+
+00:18:20.980 --> 00:18:22.861
+Zum Schluss die Checkliste.
+
+00:18:22.861 --> 00:18:24.272
+Ein Werkzeug rechnet.
+
+00:18:24.272 --> 00:18:26.623
+Du hast den Code gelesen.
+
+00:18:26.623 --> 00:18:28.974
+Du hast einen zweiten Weg.
+
+00:18:28.974 --> 00:18:30.855
+Einheiten und Größenordnung stimmen.
+
+00:18:30.855 --> 00:18:32.265
+Quellen sind geprüft.
+
+00:18:32.265 --> 00:18:33.676
+Daten sind gesichert.
+
+00:18:33.676 --> 00:18:36.027
+Bei Risiko entscheidet eine Fachperson.
+
+00:18:36.027 --> 00:18:40.730
+Vertraue dem Ergebnis erst, wenn zwei unabhängige Wege dasselbe zeigen.
+
+00:18:40.730 --> 00:18:41.670
+Viel Erfolg.
