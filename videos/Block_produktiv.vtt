@@ -1,193 +1,721 @@
 WEBVTT
 
-1
-00:00:00.400 --> 00:00:01.076
+00:00:00.400 --> 00:00:01.026
 Willkommen.
 
-2
-00:00:01.076 --> 00:00:13.481
-Dieses Modul bringt vier Fähigkeiten, die im Alltag viel Zeit sparen können: Besprechungen auswerten, gründlich recherchieren, KI Programme bedienen lassen und Modelle auf dem eigenen Rechner betreiben.
+00:00:01.076 --> 00:00:13.431
+Dieses Modul bringt vier Fähigkeiten, die im
+Alltag viel Zeit sparen können:
+Besprechungen auswerten, gründlich
+recherchieren, KI Programme bedienen lassen
+und Modelle auf dem eigenen Rechner
+betreiben.
 
-3
-00:00:13.481 --> 00:00:16.060
+00:00:13.481 --> 00:00:16.010
 Zu jedem Punkt lernst du auch die Grenzen.
 
-4
-00:00:17.267 --> 00:00:22.730
-Vor jeder Aufnahme fragst du alle Teilnehmenden und startest erst nach ihrer Zustimmung.
+00:00:17.275 --> 00:00:22.689
+Vor jeder Aufnahme fragst du alle
+Teilnehmenden und startest erst nach ihrer
+Zustimmung.
 
-5
-00:00:22.730 --> 00:00:26.455
-Nutze ein freigegebenes Werkzeug und keinen privaten Zugang.
+00:00:22.739 --> 00:00:26.414
+Nutze ein freigegebenes Werkzeug und keinen
+privaten Zugang.
 
-6
-00:00:26.455 --> 00:00:31.236
-Lege fest, wer die Mitschrift sehen darf und wann die Aufnahme gelöscht wird.
+00:00:26.464 --> 00:00:31.194
+Lege fest, wer die Mitschrift sehen darf und
+wann die Aufnahme gelöscht wird.
 
-7
-00:00:31.236 --> 00:00:34.527
-Bei Beschäftigten kann auch der Betriebsrat mitreden.
+00:00:31.244 --> 00:00:34.485
+Bei Beschäftigten kann auch der Betriebsrat
+mitreden.
 
-8
-00:00:35.733 --> 00:00:39.137
-Verlange vom Modell keine bloße Zusammenfassung.
+00:00:35.775 --> 00:00:39.128
+Verlange vom Modell keine bloße
+Zusammenfassung.
 
-9
-00:00:39.137 --> 00:00:45.092
-Bitte um drei Listen: Entscheidungen, Aufgaben mit Person und Termin, offene Fragen.
+00:00:39.178 --> 00:00:45.084
+Bitte um drei Listen: Entscheidungen,
+Aufgaben mit Person und Termin, offene
+Fragen.
 
-10
-00:00:45.092 --> 00:00:51.119
-Was nicht gesagt wurde, soll das Modell als unbekannt markieren, statt es zu erraten.
+00:00:45.134 --> 00:00:51.111
+Was nicht gesagt wurde, soll das Modell als
+unbekannt markieren, statt es zu erraten.
 
-11
-00:00:51.119 --> 00:00:56.153
-Vor dem Versand prüft jemand, der dabei war, Namen, Zahlen und Termine.
+00:00:51.161 --> 00:00:56.145
+Vor dem Versand prüft jemand, der dabei war,
+Namen, Zahlen und Termine.
 
-12
-00:00:57.367 --> 00:01:04.834
-Sage dem Modell, für wen die Übersetzung ist, welchen Ton sie haben soll und welche Begriffe fest sind.
+00:00:57.400 --> 00:01:04.818
+Sage dem Modell, für wen die Übersetzung
+ist, welchen Ton sie haben soll und welche
+Begriffe fest sind.
 
-13
-00:01:04.834 --> 00:01:08.894
-Zahlen, Namen und Verneinungen kontrollierst du gezielt.
+00:01:04.868 --> 00:01:08.878
+Zahlen, Namen und Verneinungen kontrollierst
+du gezielt.
 
-14
-00:01:08.894 --> 00:01:15.057
-Verträge und andere verbindliche Texte prüft ein Mensch mit Sprach- und Fachkenntnis.
+00:01:08.928 --> 00:01:15.040
+Verträge und andere verbindliche Texte prüft
+ein Mensch mit Sprach- und Fachkenntnis.
 
-15
-00:01:16.267 --> 00:01:21.796
-Deep Research sucht in mehreren Schritten und schreibt einen Bericht mit Verweisen.
+00:01:16.317 --> 00:01:21.797
+Deep Research sucht in mehreren Schritten
+und schreibt einen Bericht mit Verweisen.
 
-16
-00:01:21.796 --> 00:01:32.655
-Gute Ergebnisse brauchen einen klaren Auftrag: Welche Frage, welcher Zeitraum, welche Quellen zählen, und was soll ausdrücklich als unsicher gekennzeichnet werden.
+00:01:21.847 --> 00:01:32.656
+Gute Ergebnisse brauchen einen klaren
+Auftrag: Welche Frage, welcher Zeitraum,
+welche Quellen zählen, und was soll
+ausdrücklich als unsicher gekennzeichnet
+werden.
 
-17
-00:01:32.655 --> 00:01:35.587
+00:01:32.706 --> 00:01:35.587
 Der Bericht ist ein Entwurf, kein Gutachten.
 
-18
-00:01:36.800 --> 00:01:39.394
+00:01:36.858 --> 00:01:39.402
 Ein Verweis ist noch kein Beleg.
 
-19
-00:01:39.394 --> 00:01:42.555
+00:01:39.452 --> 00:01:42.563
 Öffne die Quelle und suche die Aussage.
 
-20
-00:01:42.555 --> 00:01:49.446
-Bevorzuge das Original, also Gesetz, Behörde oder Herstellerdokumentation, vor Blogs.
+00:01:42.613 --> 00:01:49.454
+Bevorzuge das Original, also Gesetz, Behörde
+oder Herstellerdokumentation, vor Blogs.
 
-21
-00:01:49.446 --> 00:01:51.067
+00:01:49.504 --> 00:01:51.075
 Achte auf das Datum.
 
-22
-00:01:51.067 --> 00:01:58.930
-Alles, woran Geld, Recht oder Gesundheit hängt, belegst du mit einer zweiten unabhängigen Quelle.
+00:01:51.125 --> 00:01:58.938
+Alles, woran Geld, Recht oder Gesundheit
+hängt, belegst du mit einer zweiten
+unabhängigen Quelle.
 
-23
-00:02:00.133 --> 00:02:02.868
-Manche Agenten bedienen Programme wie ein Mensch.
+00:02:00.192 --> 00:02:02.876
+Manche Agenten bedienen Programme wie ein
+Mensch.
 
-24
-00:02:02.868 --> 00:02:05.379
-Sie lesen den Bildschirm, klicken und tippen.
+00:02:02.926 --> 00:02:05.388
+Sie lesen den Bildschirm, klicken und
+tippen.
 
-25
-00:02:05.379 --> 00:02:12.187
-Das hilft bei wiederkehrenden Abläufen, für die es keine Schnittstelle gibt, etwa beim Übertragen von Daten in ein Portal.
+00:02:05.438 --> 00:02:12.196
+Das hilft bei wiederkehrenden Abläufen, für
+die es keine Schnittstelle gibt, etwa beim
+Übertragen von Daten in ein Portal.
 
-26
-00:02:12.187 --> 00:02:16.093
-Gibt es eine Schnittstelle, ist sie meist schneller und zuverlässiger.
+00:02:12.246 --> 00:02:16.102
+Gibt es eine Schnittstelle, ist sie meist
+schneller und zuverlässiger.
 
-27
-00:02:17.300 --> 00:02:21.913
-Gib dem Agenten ein eigenes Browserprofil ohne deine privaten Zugänge.
+00:02:17.358 --> 00:02:21.921
+Gib dem Agenten ein eigenes Browserprofil
+ohne deine privaten Zugänge.
 
-28
-00:02:21.913 --> 00:02:23.692
+00:02:21.971 --> 00:02:23.700
 Beobachte die ersten Läufe.
 
-29
-00:02:23.692 --> 00:02:27.053
-Vor dem Senden, Bezahlen und Löschen fragt er dich.
+00:02:23.750 --> 00:02:27.061
+Vor dem Senden, Bezahlen und Löschen fragt
+er dich.
 
-30
-00:02:27.053 --> 00:02:32.061
-Webseiten können versteckte Anweisungen enthalten, die den Agenten umlenken.
+00:02:27.111 --> 00:02:32.069
+Webseiten können versteckte Anweisungen
+enthalten, die den Agenten umlenken.
 
-31
-00:02:32.061 --> 00:02:37.860
-Und beachte die Nutzungsbedingungen der Seiten, denn nicht jede erlaubt Automatisierung.
+00:02:32.119 --> 00:02:37.868
+Und beachte die Nutzungsbedingungen der
+Seiten, denn nicht jede erlaubt
+Automatisierung.
 
-32
-00:02:39.067 --> 00:02:45.702
-Mit Werkzeugen wie Ollama läuft ein offenes Modell auf deinem Rechner, die Eingaben verlassen ihn dann nicht.
+00:02:39.150 --> 00:02:45.735
+Mit Werkzeugen wie Ollama läuft ein offenes
+Modell auf deinem Rechner, die Eingaben
+verlassen ihn dann nicht.
 
-33
-00:02:45.702 --> 00:02:49.780
-Die Größe des Modells hängt von Arbeitsspeicher und Grafikkarte ab.
+00:02:45.785 --> 00:02:49.814
+Die Größe des Modells hängt von
+Arbeitsspeicher und Grafikkarte ab.
 
-34
-00:02:49.780 --> 00:02:53.006
-Kleine Modelle sind schwächer als die großen Dienste.
+00:02:49.864 --> 00:02:53.040
+Kleine Modelle sind schwächer als die großen
+Dienste.
 
-35
-00:02:53.006 --> 00:02:58.607
-Lies die Lizenz, und achte auf Modellnamen mit Cloud-Zusatz, denn diese rechnen nicht lokal.
+00:02:53.090 --> 00:02:58.640
+Lies die Lizenz, und achte auf Modellnamen
+mit Cloud-Zusatz, denn diese rechnen nicht
+lokal.
 
-36
-00:02:59.833 --> 00:03:02.266
+00:02:59.900 --> 00:03:02.282
 Entscheide nach Daten und Schwierigkeit.
 
-37
-00:03:02.266 --> 00:03:09.441
-Vertrauliche und einfache Aufgaben passen gut auf ein lokales Modell, anspruchsvolle eher zu einem Dienst mit Vertrag.
+00:03:02.332 --> 00:03:09.457
+Vertrauliche und einfache Aufgaben passen
+gut auf ein lokales Modell, anspruchsvolle
+eher zu einem Dienst mit Vertrag.
 
-38
-00:03:09.441 --> 00:03:11.751
+00:03:09.507 --> 00:03:11.768
 Prüfe beides mit denselben Testfällen.
 
-39
-00:03:11.751 --> 00:03:20.203
-Lokal heißt nicht automatisch sicher: Gerät, Zugriffe und Netz müssen geschützt sein, und der Modellserver gehört nicht offen ins Internet.
+00:03:11.818 --> 00:03:20.220
+Lokal heißt nicht automatisch sicher: Gerät,
+Zugriffe und Netz müssen geschützt sein, und
+der Modellserver gehört nicht offen ins
+Internet.
 
-40
-00:03:21.433 --> 00:03:23.306
+00:03:21.483 --> 00:03:23.306
 Drei Fragen für den Alltag.
 
-41
-00:03:23.306 --> 00:03:25.804
+00:03:23.356 --> 00:03:25.803
 Durften diese Daten in das Werkzeug?
 
-42
-00:03:25.804 --> 00:03:28.371
+00:03:25.853 --> 00:03:28.370
 Ist die wichtige Aussage nachgeprüft?
 
-43
-00:03:28.371 --> 00:03:32.602
-Und hat ein Mensch zugestimmt, bevor etwas das Haus verlässt?
+00:03:28.420 --> 00:03:32.602
+Und hat ein Mensch zugestimmt, bevor etwas
+das Haus verlässt?
 
-44
-00:03:32.602 --> 00:03:35.793
-Beantwortest du eine davon mit Nein, halte an.
+00:03:32.652 --> 00:03:35.793
+Beantwortest du eine davon mit Nein, halte
+an.
 
-45
-00:03:39.200 --> 00:03:44.155
-Schreibe ein kurzes erfundenes Gespräch und lass daraus die drei Listen erstellen.
+00:03:39.275 --> 00:03:44.180
+Schreibe ein kurzes erfundenes Gespräch und
+lass daraus die drei Listen erstellen.
 
-46
-00:03:44.155 --> 00:03:47.600
-Stelle eine Recherchefrage und prüfe drei Quellen selbst.
+00:03:44.230 --> 00:03:47.625
+Stelle eine Recherchefrage und prüfe drei
+Quellen selbst.
 
-47
-00:03:47.600 --> 00:03:52.857
-Wenn dein Rechner es schafft, gib dieselbe Aufgabe einem lokalen Modell und vergleiche.
+00:03:47.675 --> 00:03:52.882
+Wenn dein Rechner es schafft, gib dieselbe
+Aufgabe einem lokalen Modell und vergleiche.
 
-48
-00:03:52.857 --> 00:03:54.670
+00:03:52.932 --> 00:03:54.695
 Halte fest, was wo besser war.
+
+00:03:55.980 --> 00:04:00.084
+Willkommen zum Zusatzmodul Präsentationen,
+Werbung und Belege mit KI.
+
+00:04:00.134 --> 00:04:08.994
+Wir bündeln hier vier Themen, die im
+Büroalltag fast täglich auftauchen und die
+alle nach demselben Muster laufen: Die KI
+entwirft, du entscheidest.
+
+00:04:09.044 --> 00:04:17.423
+Erst bauen wir Präsentationen — vom Thema
+über die Struktur bis zum fertigen Deck in
+PowerPoint, inklusive Pitch-Decks und
+Redemanuskripten.
+
+00:04:17.473 --> 00:04:22.781
+Dann generieren wir Musik mit KI, etwa als
+Hintergrund für Präsentationsvideos und
+Reels.
+
+00:04:22.831 --> 00:04:31.571
+Der dritte Block dreht sich um Sichtbarkeit:
+Suchmaschinenoptimierung, das Google
+Business Profil und die Erstellung von
+bezahlter Werbung mit KI.
+
+00:04:31.621 --> 00:04:39.097
+Und im vierten Block sortieren wir Belege
+und bereiten die Buchhaltung vor — bewusst
+als Assistenz, nicht als Steuerberatung.
+
+00:04:39.147 --> 00:04:48.850
+Als Beispielmaterial dient dabei die eigene
+Folien-Pipeline dieses Kurses: Du siehst
+also live Werkzeuge im Einsatz, mit denen
+dieses Modul selbst entstanden ist.
+
+00:04:50.105 --> 00:04:54.065
+Beginnen wir mit dem häufigsten Bürofall:
+die Präsentation.
+
+00:04:54.115 --> 00:04:57.531
+Der häufigste Fehler ist, mit der Folie
+anzufangen.
+
+00:04:57.581 --> 00:05:05.890
+Richtig ist die Reihenfolge umgekehrt: Erst
+klärst du drei Fragen — was soll das
+Publikum am Ende wissen, tun oder glauben?
+
+00:05:05.940 --> 00:05:07.113
+Wer sitzt vor mir?
+
+00:05:07.163 --> 00:05:08.676
+Wie viel Zeit habe ich?
+
+00:05:08.726 --> 00:05:17.103
+Diese drei Antworten gibst du der KI und
+lässt dir die Gliederung schreiben: fünf bis
+zwölf Folien mit je einer Kernaussage.
+
+00:05:17.153 --> 00:05:30.628
+Dann kommt der Folienentwurf per Auftrag:
+Thema, Zielgruppe, Folienzahl, Ton —
+sachlich für den Vorstand, locker fürs Team
+— und die KI liefert Titel, Bulletpoints und
+Sprechernotizen für jede Folie.
+
+00:05:30.678 --> 00:05:34.977
+Wichtig ist der dritte Punkt: Die
+Menschenarbeit bleibt bei dir.
+
+00:05:35.027 --> 00:05:49.385
+Jede Zahl im Deck prüfst du gegen die
+Quelle, Belege und Diagramme fügst du selbst
+ein, und du liest das fertige Deck einmal
+laut vor — was sich beim Vorlesen unlogisch
+anhört, fällt beim Publikum erst recht auf.
+
+00:05:50.647 --> 00:05:54.477
+Jetzt die Werkzeuge, und es lohnt sich, sie
+zu unterscheiden.
+
+00:05:54.527 --> 00:06:08.727
+Nummer eins ist der klassische Chat:
+ChatGPT, Claude oder Gemini schreiben dir
+Inhalt und Struktur, und du überträgst sie
+in die Vorlage deines Unternehmens — bei
+bestehenden Corporate-Design-Vorgaben oft
+der schnellste Weg.
+
+00:06:08.777 --> 00:06:22.085
+Nummer zwei geht direkter: Mit python-pptx
+für Python oder passenden Add-Ins erzeugt
+die KI echte PowerPoint-Dateien, inklusive
+Layout, Titelfolie und Sprechernotizen —
+ideal, wenn du Decks regelmäßig brauchst.
+
+00:06:22.135 --> 00:06:37.416
+Nummer drei sind die Design-Tools: Dienste
+wie Gamma oder Canva bauen aus einem
+einzigen Text ein komplett gestaltetes Deck
+mit Bildern und Layout — gut für schnelle,
+hübsche Ergebnisse, mit Abo-Modell und
+Cloud-Speicher als Rahmenbedingung.
+
+00:06:37.466 --> 00:06:49.757
+Und nummer vier siehst du gerade: Dieser
+Kurs selbst entsteht mit einer eigenen
+Pipeline — eine Textdatei mit Folieninhalten
+rein, ein PDF mit passenden Bildern raus,
+vollständig reproduzierbar.
+
+00:06:49.807 --> 00:06:56.627
+Vier Wege, ein Prinzip: Die KI liefert
+Rohbau und Ausbau, die Struktur und die
+Verantwortung liegen bei dir.
+
+00:06:57.897 --> 00:07:04.059
+Ein Pitch-Deck ist eine eigene Disziplin,
+denn hier entscheiden nicht Folien, sondern
+die Geschichte.
+
+00:07:04.109 --> 00:07:15.253
+Die klassische Zahlenstory läuft in sechs
+Schritten: Welches Problem hast du, wie löst
+du es, wie groß ist der Markt, wie verdienst
+du Geld, wer ist das Team — und was bittest
+du um?
+
+00:07:15.303 --> 00:07:20.235
+Diese Reihenfolge gibst du der KI als
+Skelett vor und füllst sie Folie für Folie.
+
+00:07:20.285 --> 00:07:29.892
+Die Zehn-Folien-Regel hilft dabei: Eine Idee
+je Folie, Zahlen groß und früh, Text klein —
+wer in der zehnten Minute noch Bulletpoints
+vorliest, hat verloren.
+
+00:07:29.942 --> 00:07:37.703
+Und jetzt der Teil, den fast niemand macht
+und der den größten Unterschied bringt: Lass
+die KI die Investoren-Runde simulieren.
+
+00:07:37.753 --> 00:07:47.360
+Gib ihr dein Deck als Text und den Auftrag,
+als kritischer Investor die fünf härtesten
+Fragen zu stellen — zum Wettbewerb, zu den
+Zahlen, zur Skalierbarkeit.
+
+00:07:47.410 --> 00:07:54.187
+Was du dann nicht beantworten kannst, ist
+genau der Teil, den du vor dem echten Termin
+noch nacharbeiten musst.
+
+00:07:55.438 --> 00:08:00.911
+Zu jeder Präsentation gehört das gesprochene
+Wort, und auch hier hilft die KI in Stufen.
+
+00:08:00.961 --> 00:08:13.213
+Stufe eins sind die Sprechernotizen: Aus dem
+Folieninhalt schreibt die KI zu jedem Slide
+zwei bis drei Sätze Stichpunkte — gerade
+genug, damit du nicht am Bildschirm abliest,
+aber nichts vergisst.
+
+00:08:13.263 --> 00:08:26.519
+Stufe zwei ist das wörtliche Manuskript für
+wichtige Auftritte: Die KI formuliert aus,
+und dabei gibst du die Redezeit vor — bei
+hundertzwanzig Wörtern pro Minute rechnen
+rund neunhundert Wörter auf zehn Minuten.
+
+00:08:26.569 --> 00:08:33.235
+Lass dir zusätzlich eine Zeitangabe je
+Abschnitt mitliefern, dann siehst du beim
+Üben, wo du zu lang wirst.
+
+00:08:33.285 --> 00:08:44.030
+Stufe drei ist das Feinschleifen, und da
+machst du die Arbeit: Schachtelsätze kürzen,
+Fachwörter ersetzen, wo das Publikum sie
+nicht kennt, Pausen und Betonungen
+markieren.
+
+00:08:44.080 --> 00:08:52.566
+Und dann der älteste Trick der Redekunst,
+den keine KI ersetzt: einmal komplett laut
+sprechen, am besten mit dem Handy als
+Aufzeichnung.
+
+00:08:52.616 --> 00:08:55.328
+Was beim Zuhören stolpert, überarbeitest du.
+
+00:08:56.605 --> 00:09:00.167
+Ein Bereich, den viele völlig unterschätzen,
+ist Musik.
+
+00:09:00.217 --> 00:09:07.390
+Dienste wie Suno oder Udio erzeugen aus
+einem Textauftrag komplette Tracks — mit
+Gesang oder als Instrumental.
+
+00:09:07.440 --> 00:09:11.855
+Der erste Punkt ist wie immer beim
+KI-Handwerk: Präzise beschreiben.
+
+00:09:11.905 --> 00:09:21.574
+Nicht Musik für Video, sondern: entspannter
+Lo-fi-HipHop, ohne Gesang, neunzig BPM,
+dezente Klaviermelodie, dreißig Sekunden,
+für einen Kursabspann.
+
+00:09:21.624 --> 00:09:24.989
+Je genauer der Auftrag, desto brauchbarer
+der Track.
+
+00:09:25.039 --> 00:09:36.349
+Der zweite Punkt ist die Videounterlegung:
+Instrumentals passen fast überall — unter
+Reels, unter Kursvideos, als unverbindliche
+Beschallung, bevor das Publikum Platz nimmt.
+
+00:09:36.399 --> 00:09:50.073
+Punkt drei ist die Struktur: Statt einen
+perfekten Track zu erwarten, fragst du
+Intro, Hauptteil und Ausklang separat an und
+schneidest die besten Takes zusammen — das
+gleiche Prinzip wie bei Kapiteln im Text.
+
+00:09:50.123 --> 00:09:53.422
+Und Punkt vier ist Pflicht, kein Bonus: die
+Rechte.
+
+00:09:53.472 --> 00:10:05.374
+Nutzungsbedingungen lesen — kommerzielle
+Nutzung ist je Abo-Modell unterschiedlich
+erlaubt, manche Dienste verlangen
+Namensnennung, und für Werbeanzeigen gelten
+oft strengere Regeln.
+
+00:10:05.424 --> 00:10:09.445
+Für unseren Kurs sind die Tracks im Haus:
+genau so entstanden.
+
+00:10:10.730 --> 00:10:14.442
+Der dritte Block betrifft jeden
+Selbstständigen: gefunden werden.
+
+00:10:14.492 --> 00:10:19.419
+Suchmaschinenoptimierung klingt nach
+Hexenwerk, ist aber mit KI ein ehrlicher
+Prozess.
+
+00:10:19.469 --> 00:10:31.226
+Erst die Keywords: Statt zu raten, wonach
+Kunden suchen, lässt du die KI die
+Suchfragen deiner Zielgruppe auflisten und
+nach Suchintention sortieren — will jemand
+nur informieren, vergleichen oder kaufen?
+
+00:10:31.276 --> 00:10:34.120
+Je Intention schreibt man unterschiedliche
+Seiten.
+
+00:10:34.170 --> 00:10:48.589
+Dann das Texten, und hier hat die KI einen
+echten Vorteil: Sie strukturiert je Seite
+eine Hauptfrage — Titel mit dem Suchwort,
+die Antwort in den ersten beiden Sätzen,
+Zwischenüberschriften als Unterfragen, am
+Ende ein Satz mit Handlungsaufforderung.
+
+00:10:48.639 --> 00:10:55.593
+Genau diese Struktur lesen Suchmaschinen
+heutzutage am liebsten, weil sie sie selbst
+als direkte Antwort anzeigen können.
+
+00:10:55.643 --> 00:11:03.290
+Der dritte Punkt sind die Technik-Flicken,
+die KI zuverlässig prüft:
+Meta-Beschreibungen, Alt-Texte für Bilder,
+interne Verlinkungen.
+
+00:11:03.340 --> 00:11:12.840
+Aber ehrlich bleiben: Ladezeiten,
+Mobile-Ansicht und Indexierung prüfst du mit
+Tools wie PageSpeed Insights und der Search
+Console — das macht kein Chatbot für dich.
+
+00:11:14.105 --> 00:11:25.839
+Für lokale Betriebe ist das Google Business
+Profil die wichtigste Einzelmaßnahme — mehr
+als jede Website-Anpassung, denn es
+entscheidet über den Eintrag in Maps und die
+lokalen Suchergebnisse.
+
+00:11:25.889 --> 00:11:31.117
+Der erste Punkt ist die Vollständigkeit:
+Öffnungszeiten, Leistungen, Kategorie,
+Fotos.
+
+00:11:31.167 --> 00:11:37.316
+Lass die KI dein Profil gegen drei örtliche
+Mitbewerber prüfen: Was bieten die an, das
+bei dir fehlt?
+
+00:11:37.366 --> 00:11:39.280
+Welche Fotos sind dort zu sehen?
+
+00:11:39.330 --> 00:11:51.494
+Der zweite Punkt sind die Beiträge: Google
+belohnt aktive Profile, und die KI liefert
+dir einen Monatsplan — jede Woche ein
+Beitrag mit Angebot, Neuigkeit oder Tipp, in
+deinem Ton, mit klarem Aufruf.
+
+00:11:51.544 --> 00:11:56.097
+Der dritte Punkt ist das heikelste und
+wichtigste: Bewertungen beantworten.
+
+00:11:56.147 --> 00:12:04.137
+Die KI entwirft die Antwort, aber du liest
+persönlich dagegen — freundlich, konkret,
+mit Bezug auf das Gesagte, ohne
+Bausteinsound.
+
+00:12:04.187 --> 00:12:10.643
+Zwei Regeln dabei: Nie über Kunden im
+Antworttext spekulieren und nie über den
+Bewertungsverlauf streiten.
+
+00:12:10.693 --> 00:12:19.235
+Ein gutes Antwortmuster auf eine kritische
+Bewertung ist Gold wert — lass dir drei
+Varianten dafür schreiben und passe sie an
+deinen Ton an.
+
+00:12:20.522 --> 00:12:24.862
+Jetzt die bezahlte Werbung, das Feature mit
+dem direktesten Geldbezug.
+
+00:12:24.912 --> 00:12:31.009
+Der erste Schritt passiert vor der KI:
+Zielgruppe, Angebot, Alleinstellung und
+Ziel-URL festlegen.
+
+00:12:31.059 --> 00:12:36.779
+Erst wenn das steht, schreibt die KI
+Anzeigen — und zwar Varianten statt eines
+Meisterwerks.
+
+00:12:36.829 --> 00:12:48.319
+Fünf Headlines, fünf Anzeigetexte, vier
+Bildideen je Kampagne: Nicht weil mehr
+besser ist, sondern weil du bei Werbung nie
+weißt, was zieht — der Test entscheidet,
+nicht der Geschmack.
+
+00:12:48.369 --> 00:12:56.535
+Der dritte Punkt ist die Plattform: Google
+Ads lebt von Suchbegriffen — hier schreibt
+die KI Anzeigen exakt um die Suchfrage
+herum.
+
+00:12:56.585 --> 00:13:03.183
+Meta und Instagram leben von der
+Bildaufmerksamkeit — hier baut die KI den
+Einstiegssatz als Stopp-Signal.
+
+00:13:03.233 --> 00:13:08.765
+Und der vierte Punkt sind die Bilder und
+Videos: KI-Tools liefern Motive und kurze
+Clips.
+
+00:13:08.815 --> 00:13:19.239
+Aber Vorsicht bei zwei Dingen: deine
+Markenrichtlinien — Farben, Logo, Ansprache
+— musst du selbst durchsetzen, und das
+Produkt selbst zeigst du echt, nicht
+generiert.
+
+00:13:19.289 --> 00:13:25.762
+Ein KI-Bild eines Produkts, das so nicht
+existiert, ist schnelles Geld für den Anwalt
+des Wettbewerbers.
+
+00:13:27.022 --> 00:13:33.209
+Bevor du die erste Anzeige schaltest, die
+Regeln — denn werbung ist das regelstärkste
+Feld im ganzen Kurs.
+
+00:13:33.259 --> 00:13:34.856
+Punkt eins: keine Garantien.
+
+00:13:34.906 --> 00:13:46.741
+Rendite, Erfolg, garantiert, versprochen —
+die KI schreibt diese Wörter gerne ein, weil
+sie gut klingen, und genau deshalb liest du
+jede Anzeige dagegen: Was du nicht belegen
+kannst, schreibst du nicht.
+
+00:13:46.791 --> 00:13:53.624
+Punkt zwei ist die Kennzeichnung: Werbung
+muss als solche erkennbar sein — als
+Anzeige, als gesponsert, je Plattform.
+
+00:13:53.674 --> 00:14:06.097
+Und bei KI-generierten Inhalten ziehen die
+Plattformen die Regeln gerade an: KI-Bilder
+und KI-Stimmen müssen zunehmend
+gekennzeichnet werden, manche Plattformen
+verlangen es für politische Inhalte schon
+komplett.
+
+00:14:06.147 --> 00:14:15.688
+Punkt drei ist die Grundaufteilung, die dich
+sicher macht: Die KI entlastet beim Text,
+beim Variantenbau, beim Formatieren — aber
+die Verantwortung bleibt bei dir.
+
+00:14:15.738 --> 00:14:23.689
+Das Gesetz gegen den unlauteren Wettbewerb,
+die Datenschutz-Einwilligung für Zielgruppen
+und die Plattformregeln liest niemand für
+dich.
+
+00:14:23.739 --> 00:14:31.632
+Und noch ein Profi-Tipp: Bewahre jede
+Freigabe und jeden Anzeigentext mit Datum ab
+— wenn eine Beschwerde kommt, entscheidet
+der Beleg.
+
+00:14:32.897 --> 00:14:37.950
+Der letzte Block ist der unbeliebteste und
+der dankbarste: Belege und Buchhaltung.
+
+00:14:38.000 --> 00:14:47.970
+Vorweg die klare Ansage: Was hier kommt, ist
+Assistenz für die Vorbereitung, keine
+Steuerberatung — die Beratung macht der
+Steuerberater, und das bleibt auch so.
+
+00:14:48.020 --> 00:14:58.736
+Der erste Schritt ist das Erfassen: Foto vom
+Beleg, und die KI liest Betrag, Datum,
+Händler und Währung aus — strukturiert
+landet das in einer Tabelle statt in der
+Schuhbox.
+
+00:14:58.786 --> 00:15:07.884
+Der zweite Schritt ist das Zuordnen: Die KI
+schlägt Buchungskategorien vor —
+Reisekosten, Bürobedarf, Bewirtung — und
+begründet die Zuordnung kurz.
+
+00:15:07.934 --> 00:15:12.676
+Du bestätigst oder korrigierst, und mit
+jedem Monat wird das Muster stabiler.
+
+00:15:12.726 --> 00:15:21.638
+Der dritte Punkt ist die Arbeitsverteilung:
+Du lieferst sortiert, kategorisiert,
+abgelegt — die verbindliche Beurteilung
+überlässt du dem Profi.
+
+00:15:21.688 --> 00:15:24.812
+Diese Aufteilung spart beiden Seiten Zeit
+und Geld.
+
+00:15:24.862 --> 00:15:27.986
+Und Punkt vier ist nicht verhandelbar:
+Datenschutz.
+
+00:15:28.036 --> 00:15:30.226
+Belege enthalten Namen und Adressen.
+
+00:15:30.276 --> 00:15:39.997
+Verarbeitung möglichst lokal, ansonsten nur
+in Diensten mit klarem Datenschutz — niemals
+der offene Chat mit einem Belegfoto, auf dem
+der Kunde zu sehen ist.
+
+00:15:41.272 --> 00:15:46.109
+Jetzt du, und wir machen alles aus diesem
+Modul einmal in einer halben Stunde durch.
+
+00:15:46.159 --> 00:16:02.632
+Schritt eins: Nimm ein echtes Thema aus
+deinem Alltag — die Vorstellung deines
+Angebots, ein Team-Update, ein
+Kundenvorschlag — und baue ein
+Fünf-Folien-Deck: Erst die drei Ziel-Fragen
+beantworten, dann die Gliederung aus der KI,
+dann Folientexte mit Bulletpoints und
+Sprechernotizen.
+
+00:16:02.682 --> 00:16:04.028
+Lies es einmal laut vor.
+
+00:16:04.078 --> 00:16:15.897
+Schritt zwei geht in die Tiefe: Generiere
+einen dreißig-Sekunden-Instrumental-Track
+als Abspann für dein Deck und schreibe drei
+Google-Business-Beiträge für den kommenden
+Monat — Angebot, Neuigkeit, Tipp.
+
+00:16:15.947 --> 00:16:25.554
+Schritt 3 ist der Belege-Block: Fotografiere
+fünf Belege aus diesem Monat, lass Betrag,
+Datum und Händler auslesen und in eine
+Tabelle mit Kategorievorschlag bringen.
+
+00:16:25.604 --> 00:16:38.412
+Wenn du diese drei Schritte einmal durch
+hast, hast du den Büroalltag-Workflow
+komplett: Struktur vor Folien, Varianten
+statt Meisterwerk, Vorbereitung statt
+Beratung — und die Verantwortung da, wo sie
+hingehört: bei dir.
